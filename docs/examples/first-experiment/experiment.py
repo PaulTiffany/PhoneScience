@@ -91,7 +91,10 @@ def main():
         if len(times) != len(distances) or len(linear) != len(distances) or len(square) != len(distances):
             raise ValueError("The number of results does not match the number of readings.")
         write_json("results.json", result)
-        table = "\n".join(f"| {t:g} | {d:g} | {l:.2f} | {q:.2f} |" for t,d,l,q in zip(times,distances,linear,square))
+        readings = "\n".join(
+            f"- **Time {t:g}:** recorded {d:g}; steady {l:.2f}; accelerating {q:.2f}."
+            for t, d, l, q in zip(times, distances, linear, square)
+        )
         verdict = ("Both ideas fit equally well within the computer's rounding limit."
                    if winner == "tie" else f"Smaller error: {winner}. This idea fits these numbers better.")
         summary = f"""# Galileo's rolling-ball experiment
@@ -100,9 +103,11 @@ Question: Does the ball move at a steady speed, or does it pick up speed as it r
 
 Input: {origin}. Time: {time_unit}. Distance: {distance_unit}.
 
-| Time | Recorded distance | Steady-speed model | Accelerating model |
-| ---: | ---: | ---: | ---: |
-{table}
+## Readings
+
+Each line gives the recorded distance and both models' guesses.
+
+{readings}
 
 How far off were the two guesses? (Error in {distance_unit}; smaller is better.)
 

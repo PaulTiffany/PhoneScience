@@ -6,17 +6,15 @@ Start with a question. Let a remote computer help with the math. Look at the res
 
 ## What would you like to do?
 
-| I want to… | Start here |
-| --- | --- |
-| Try a lesson without an account | [Read Galileo's results](guides/WALKTHROUGH.md#1-read-a-real-result-no-account-required) |
-| Learn with help from an AI | [Copy a message for your AI](../AGENTS.md#start-a-lesson) |
-| Set up my phone | [Setup guide](guides/SETUP.md) |
-| Start my own research project | [Create a project from the template](guides/WALKTHROUGH.md#a-make-your-own-copy-once) |
-| Change my project's front page | [Make the project yours](guides/WALKTHROUGH.md#make-the-project-yours) |
-| Plan my own science test | [Researcher guide](guides/RESEARCHER.md) |
-| Run my first test | [Run the experiment](guides/WALKTHROUGH.md#2-run-the-practice-experiment) |
-| Share a question or my project | [Share an idea](guides/WALKTHROUGH.md#3-contribute-an-idea) |
-| Set up tools for a research team | [Maintainer guide](guides/MAINTAINER.md) |
+- [Read Galileo's results](guides/WALKTHROUGH.md#1-read-a-real-result-no-account-required) — no account needed.
+- [Learn with AI](../AGENTS.md#start-a-lesson).
+- [Set up my phone](guides/SETUP.md).
+- [Create my own project](guides/WALKTHROUGH.md#a-make-your-own-copy-once).
+- [Change my front page](guides/WALKTHROUGH.md#make-the-project-yours).
+- [Run my first test](guides/WALKTHROUGH.md#2-run-the-practice-experiment).
+- [Plan my own test](guides/RESEARCHER.md).
+- [Share a question or project](guides/WALKTHROUGH.md#3-contribute-an-idea).
+- [Set up research tools](guides/MAINTAINER.md).
 
 ## Five useful words
 

@@ -41,7 +41,9 @@ class ExperimentTests(unittest.TestCase):
             return json.loads((out / "results.json").read_text()), summary
 
     def test_historical(self):
-        result, _ = self.run_case()
+        result, summary = self.run_case()
+        self.assertIn("**Time 1:** recorded 33; steady", summary)
+        self.assertNotIn("| Recorded distance |", summary)
         self.assertEqual(result["distance"], [33, 130, 298, 526, 824, 1192, 1620, 2104])
         self.assertAlmostEqual(result["linear"]["rmse"], 269.76169, places=4)
         self.assertAlmostEqual(result["quadratic"]["rmse"], 3.35881, places=4)

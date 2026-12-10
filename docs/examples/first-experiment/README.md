@@ -8,7 +8,7 @@ About 400 years ago, Galileo studied a ball rolling down a slope. In his book *T
 
 These numbers come from Galileo's notes, as read by a historian. They show how far the ball had gone at each tick of time. Each tick has the same length.
 
-| Ticks of time | Total distance (points) |
+| Time (ticks) | Distance (points) |
 | ---: | ---: |
 | 1 | 33 |
 | 2 | 130 |
@@ -67,4 +67,4 @@ The [analysis code](experiment.py) fits two zero-intercept, one-parameter models
 - [Rice University, Galileo's Inclined Plane Experiment](https://galileo.library.rice.edu/lib/student_work/experiment95/inclined_plane.html), 1995: physical replication of the rolling ball and water-clock procedure.
 - [Museo Galileo, inclined plane](https://catalogue.museogalileo.it/object/InclinedPlane.html): a later teaching instrument, not Galileo's verified original apparatus.
 
-We attribute the historical numbers to their sources. We do not redistribute manuscript images or copyrighted modern text. The [software checks](test_experiment.py) cover the historical result, steady speed, acceleration, ties, bad inputs and changes to the historical data file. The checks also compare file hashes. We have not yet independently checked a successful hosted run or a beginner's home experiment.
+We attribute the historical numbers to their sources. We do not redistribute manuscript images or copyrighted modern text. The [software checks](test_experiment.py) document the mechanical tests.

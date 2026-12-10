@@ -31,15 +31,10 @@ You can read the guides without an account. You do not need to pay for AI to tak
 - [Methodology](PHONE_SCIENCE.md) — rules for sound, repeatable research.
 - [Researcher guide](guides/RESEARCHER.md) — plan, run, and review a test.
 - [Maintainer guide](guides/MAINTAINER.md) — set up tools for a research project.
-- [Past projects and source review](guides/REFERENCES.md) — examples and lessons learned.
 - [Experiment plan](templates/EXPERIMENT.md) and [result record](templates/RECEIPT.md) — forms you can reuse.
 
 A green check means the computer finished its checks. It does not mean your idea was right. Keep the evidence so someone else can check your work.
 
-## Status and license
-
-Phone Science is still being tested. We build it from a phone with help from remote tools.
-
-Methodology v0.3 is a draft. All six Galileo software checks passed on a separate computer. We have not yet verified a successful run on GitHub or completed a beginner trial. No research jobs run on their own.
+## License
 
 [MIT License](../LICENSE) — Copyright (c) 2026 Paul Carver Tiffany III. Data and other work from outside this project keep their original rights and terms.

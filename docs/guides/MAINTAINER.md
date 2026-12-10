@@ -6,13 +6,11 @@ Keep one CLI for local and hosted execution. Git holds the source, experiment co
 
 ## Data acquisition choices
 
-| Situation | Mechanism | Required evidence |
-|---|---|---|
-| Small redistributable fixtures | Git-tracked files | Identity, origin, license, digest |
-| Independent dataset repository | Git submodule | Expected and checked-out commit, consumed file paths and digests, LFS/external object checks where needed |
-| External file | URL + version + SHA-256 index | Expected and actual digest, source citation, access and license |
-| Large archive | Bounded remote download/cutout | Product ID/release, query, expected and actual digests where available |
-| Repeat costly downloads | Optional cache | Same identity/integrity checks on cache hit and miss |
+- **Small fixture:** Git-tracked file; record identity, origin, license and digest.
+- **Git dataset:** submodule; verify expected and checked-out commit and consumed file digests, including external objects.
+- **External file:** URL, version and SHA-256 index; verify digest and record citation and rights.
+- **Large archive:** bounded download; record product ID, release, query and digests.
+- **Cache:** apply the same checks on cache hits and misses.
 
 If no expected digest exists, discovery can establish one; label the first acquisition as such. An exact replay must enforce the expected digest or stop. If the original data are no longer retrievable, mark exact replay unavailable. Do not silently substitute a new observation or reduction.
 
@@ -25,35 +23,9 @@ If no expected digest exists, discovery can establish one; label the first acqui
 - Always attempt to emit a diagnostic/receipt when a stage fails. Use allowlisted output paths, exclude secrets and raw data by default, and make missing mandatory output an execution failure.
 - Put small durable evidence in the appropriate versioned research repository or archive, through review; artifacts and caches are temporary. Public receipts must not depend on private source access or leak private inputs. Include hashes of evidence files, not secrets or credentials.
 
-## Minimal workflow shape (illustrative, not a drop-in workflow)
+## Workflow example
 
-```yaml
-name: Run experiment
-on: [workflow_dispatch]
-permissions:
-  contents: read
-jobs:
-  experiment:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      # Pin reviewed action SHAs in a real project.
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: python -m pip install -r requirements.txt
-      - run: python scripts/run_experiment.py --contract experiments/example.json --out run
-      - name: Upload compact evidence
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: experiment-evidence
-          path: run/evidence/
-          if-no-files-found: error
-```
-
-The example CLI and contract paths are placeholders. Implement them with an always-written stage receipt and validate required outputs on successful execution. If using submodules, configure recursive checkout only as needed and ensure exact pins and access. Do not add a privileged publishing step to an untrusted workflow.
+Adapt the [Galileo workflow](../../.github/workflows/first-experiment.yml). Keep one analysis entry point, pinned actions, read-only access, bounded execution, failure receipts and artifact upload. Configure submodule checkout only when needed. Do not add privileged publishing to untrusted workflows.
 
 ## Acceptance test for a new project
 

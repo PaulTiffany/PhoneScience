@@ -36,7 +36,7 @@ Write down who made the data, the source link, the version, the units and the ru
 
 Ask your AI to check that the computer used the right files. It can compare a file's hash (a code made from its bytes) with the expected code. If the file changed or is missing, do not quietly use a new one. Record the problem. A new version may need a new test plan.
 
-For an example using real hosted data, see the [carbon data project](https://github.com/PaulTiffany/ja-orbit-03/blob/a4e4877d5f6447f5a32334a0f024ac8c8722f511/packets/0004-co2-fossil-submodule.md). You do not need to learn Git commands to begin.
+You do not need to learn Git commands to begin.
 
 ### Make a fair test
 

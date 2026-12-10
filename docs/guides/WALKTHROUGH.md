@@ -19,7 +19,7 @@ No account is needed for this part.
 
 1. Follow [steps 1 and 2 of the setup guide](SETUP.md) to get a GitHub account.
 2. Open [Create a project from PhoneScience](https://github.com/PaulTiffany/PhoneScience/generate). Or open [PhoneScience](https://github.com/PaulTiffany/PhoneScience) and tap **Use this template**, then **Create a new repository**.
-![The green Use this template button with Create a new repository below it.](https://docs.github.com/assets/cb-76823/images/help/repository/use-this-template-button.png)
+[![The green Use this template button with Create a new repository below it.](https://docs.github.com/assets/cb-76823/images/help/repository/use-this-template-button.png)](https://docs.github.com/assets/cb-76823/images/help/repository/use-this-template-button.png)
 
 *Example from [GitHub Docs](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
@@ -39,7 +39,7 @@ The README is the front page of your project. Change it to tell people what you 
 2. Tap **Code** to see your files. Tap **README.md** in the main list, not the README inside docs.
 3. Tap the pencil icon near the top of the file to edit it. If you cannot see it, sign in, check that the project is yours, and try Desktop site in your browser.
 
-![The pencil edit button above a GitHub file, outlined in orange.](https://docs.github.com/assets/cb-47646/images/help/repository/edit-file-edit-button.png)
+[![The pencil edit button above a GitHub file, outlined in orange.](https://docs.github.com/assets/cb-47646/images/help/repository/edit-file-edit-button.png)](https://docs.github.com/assets/cb-47646/images/help/repository/edit-file-edit-button.png)
 
 *Example from [GitHub Docs](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
@@ -50,7 +50,8 @@ The README is the front page of your project. Change it to tell people what you 
 
 ## My question
 
-Do plants grow better in daylight or under a lamp?
+Do plants grow better in daylight
+or under a lamp?
 
 ## My work
 
@@ -73,7 +74,7 @@ More help: [Edit a file on GitHub](https://docs.github.com/en/repositories/worki
 
 1. In your copy, tap the **Actions** tab. This is where GitHub runs tests on its computers.
 
-![The Actions tab next to Code, Issues, Pull requests and Discussions, outlined in orange.](https://docs.github.com/assets/cb-12958/images/help/repository/actions-tab-global-nav-update.png)
+[![The Actions tab next to Code, Issues, Pull requests and Discussions, outlined in orange.](https://docs.github.com/assets/cb-12958/images/help/repository/actions-tab-global-nav-update.png)](https://docs.github.com/assets/cb-12958/images/help/repository/actions-tab-global-nav-update.png)
 
 *Example screen from [GitHub Docs: Run a workflow](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
@@ -81,7 +82,7 @@ More help: [Edit a file on GitHub](https://docs.github.com/en/repositories/worki
 3. Choose **First Phone Science experiment**.
 4. Tap **Run workflow**. Keep the default branch, usually called main. Leave the distances box empty to use Galileo's numbers. Tap the button to start.
 
-![The Run workflow button above a list of runs, outlined in orange.](https://docs.github.com/assets/cb-52943/images/help/actions/actions-workflow-dispatch.png)
+[![The Run workflow button above a list of runs, outlined in orange.](https://docs.github.com/assets/cb-52943/images/help/actions/actions-workflow-dispatch.png)](https://docs.github.com/assets/cb-52943/images/help/actions/actions-workflow-dispatch.png)
 
 *Example screen from [GitHub Docs: Run a workflow](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Your workflow has a different name.*
 
@@ -94,7 +95,7 @@ Can't find the button? Check that you are in your own copy and that Actions is e
 ### C. Read the results
 
 1. Open your finished run. Find its summary.
-2. Look at the table. It shows the recorded distances and two guesses for how the ball moves: steady speed and constant acceleration (speed that grows at a steady rate).
+2. Look at the readings. They show the recorded distances and two guesses for how the ball moves: steady speed and constant acceleration (speed that grows at a steady rate).
 3. Find the error for each guess. A smaller error means the guess is closer to the recorded numbers.
 4. Which guess fits better, or are they tied? How do you know? Save the link to your run and write down your answer.
 
@@ -131,13 +132,11 @@ You can also keep your question in your own project or notes. Use the [test plan
 
 ## If you get stuck
 
-| Problem | What to try |
-| --- | --- |
-| Can't find Use this template or Actions. | Try Desktop site in your browser. |
-| Can't find Run workflow. | Check your own copy and enable Actions if needed. |
-| GitHub asks for a code. | See the [setup guide](SETUP.md). |
-| The run has a red X. | Read the failed step. It does not mean your science idea was wrong. |
-| Can't download the result. | Sign in and check whether the file is still available. |
-| AI can't see a file. | Open it in your browser or check its access. |
+- **Can't find Use this template or Actions.** Try Desktop site in your browser.
+- **Can't find Run workflow.** Check your own copy and enable Actions if needed.
+- **GitHub asks for a code.** See the [setup guide](SETUP.md).
+- **The run has a red X.** Read the failed step. It does not mean your science idea was wrong.
+- **Can't download the result.** Sign in and check whether the file is still available.
+- **AI can't see a file.** Open it in your browser or check its access.
 
 You can stop at any point. Asking a good question and reading the evidence are part of science, too.

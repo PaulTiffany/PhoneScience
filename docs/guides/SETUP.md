@@ -1,7 +1,5 @@
 # Set up Phone Science on your phone
 
-*Last reviewed: December 10, 2026.*
-
 You can read public research without an account. To run your own test, you will need a GitHub account. GitHub is a website that can store your work and run tests for you.
 
 You do not need to install coding tools or buy an AI plan for the first lesson.
@@ -42,7 +40,7 @@ Open the app after installing it. Follow its welcome steps. Google Authenticator
 2. Find **Two-factor authentication**. Tap **Enable two-factor authentication**. If asked to choose a method, choose the authenticator app.
 3. GitHub shows a QR code. Since you are using the same phone, tap **setup key** below the QR code. Copy the key that GitHub gives you.
 
-![GitHub's QR code screen. The setup key link below the hidden QR code is outlined in orange.](https://docs.github.com/assets/cb-48626/images/help/2fa/ghes-3.8-and-higher-2fa-wizard-app-click-code.png)
+[![GitHub's QR code screen. The setup key link below the hidden QR code is outlined in orange.](https://docs.github.com/assets/cb-48626/images/help/2fa/ghes-3.8-and-higher-2fa-wizard-app-click-code.png)](https://docs.github.com/assets/cb-48626/images/help/2fa/ghes-3.8-and-higher-2fa-wizard-app-click-code.png)
 
 *Example screen from [GitHub Docs](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use your own setup key, not an example.*
 
@@ -100,14 +98,12 @@ More help: [Claude and GitHub](https://support.claude.com/en/articles/10167454-u
 
 ## 6. Need help?
 
-| Problem | Try this |
-| --- | --- |
-| I cannot find a button. | Turn on Desktop site in your browser. |
-| GitHub asks for a code. | Finish step 2 on GitHub. Do not send the code to your AI. |
-| AI cannot find my project. | Check the name and your [GitHub app settings](https://github.com/settings/installations). |
-| AI cannot read even a public file. | Open the file in your browser. Try linking the AI again in its settings. |
-| AI can read but cannot make changes. | Use the [browser steps to edit a file](WALKTHROUGH.md#make-the-project-yours) or ask a trusted helper. |
-| AI asks for a password or a secret code. | Do not share it. Sign in on the official site yourself. |
+- **I cannot find a button.** Turn on Desktop site in your browser.
+- **GitHub asks for a code.** Finish step 2 on GitHub. Do not send the code to your AI.
+- **AI cannot find my project.** Check the name and your [GitHub app settings](https://github.com/settings/installations).
+- **AI cannot read even a public file.** Open the file in your browser. Try linking the AI again in its settings.
+- **AI can read but cannot make changes.** Use the [browser steps to edit a file](WALKTHROUGH.md#make-the-project-yours) or ask a trusted helper.
+- **AI asks for a password or a secret code.** Do not share it. Sign in on the official site yourself.
 
 You can remove an AI's access without deleting your work. Check the AI's settings and your GitHub app settings.
 

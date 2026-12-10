@@ -1,147 +1,118 @@
-# Phone Science
+# Phone Science methodology
 
-**Methodology v0.3 — draft for researcher approval, 2026-12-10**  
-**Research lineage:** Paul Tiffany, May–August 2026 and onward.
-
-**Implementation status:** On December 10, 2026, all six Galileo regression tests passed in an isolated Python environment using byte-for-byte copies from commit [22d4f69](https://github.com/PaulTiffany/PhoneScience/commit/22d4f690ecabad8b18247b2c2940bae9a856f83a) (Git blob hashes checked before execution). The tests cover the historical data, steady speed, acceleration, ties, eight invalid inputs and an altered historical data file. The workflow's fallback shell step was separately executed from the hash-checked YAML with simulated step outcomes: failure receipt, removal of stale results, evidence hashes and preservation of an existing receipt all passed. These are software checks, not GitHub-hosted runs. A fresh template-based project on a phone, hosted execution, independent AI tutoring and beginner trials remain open. Approval of the written method is separate from evidence of usability.
+**v0.4 — draft**
 
 ## 1. Purpose
 
-Phone Science is a method for conducting reproducible computational research from a lightweight, browser-accessible control surface. The phone is sufficient for directing, inspecting and adjudicating an experiment; the data and computation may reside elsewhere. A phone is not required: the same protocol should work from any ordinary browser or local command line.
+Conduct reproducible research from a browser, including a phone. Separate research judgment from computational execution. Keep the research record independent of any chat, AI assistant or particular hosting service.
 
-The method separates research judgment from computational execution. The researcher need not maintain a workstation, download a complete archive, or keep a session alive while an experiment runs. The scientific record must nevertheless be inspectable and replayable independently of the conversation that produced it.
-
-**Keep data at its source when practical; bring the computation to the data.** Store small original or lawfully redistributable fixtures when useful. Otherwise reference pinned upstream repositories or fetch bounded, identified inputs from their archives at execution time. Preserve compact evidence, not unnecessary copies of public archives.
-
-> The stub is the contract; the workflow is the bridge; the certificate is the authority concerning what was mechanically verified — not a substitute for scientific judgment.
+Keep data at its source when practical. Move computation to the data and retain compact evidence.
 
 ## 2. Architecture
 
-```text
-Researcher / AI-assisted browser session
-          |
-          v
-Versioned experiment contract (Git)
-          |
-          v
-Hosted runner (GitHub Actions or equivalent)
-          | <--- pinned fixtures / submodules
-          | <--- bounded fetch from authoritative data archive
-          v
-Deterministic CLI: preflight -> analysis -> validation
-          |
-          v
-Small, inspectable evidence bundle + run record
-          |
-          v
-Researcher review -> claim ledger -> next experiment
-```
+1. Researcher defines the question.
+2. Versioned experiment plan specifies the test.
+3. Remote runner retrieves verified inputs.
+4. Analysis runs and checks its outputs.
+5. Evidence and a run record are saved.
+6. Researcher reviews the result and decides what follows.
 
-The runner is an execution environment, not the scientific authority. The same CLI should be callable locally and by hosted automation. Do not create a second scientific implementation solely for CI. The method requires neither a custom hosted service nor an LLM in the execution loop.
+Use one analysis entry point for local and hosted execution. AI is optional.
 
 ## 3. Research contract
 
-Before execution, version a compact contract that specifies:
+Before execution, record:
 
-- Research question, purpose, owner and experiment identifier.
-- Result class: formal derivation, exploratory experiment, AI-generated candidate hypothesis, researcher-approved hypothesis, confirmatory experiment, or adjudicated claim.
-- Inputs and their identities; sampling or selection rules; exclusions; relevant calibration and data provenance.
-- Analysis entry point, configuration, seeds where applicable, and dependency/environment requirements.
-- Controls, measurement definitions, expected evidence products, and computational budget.
-- For confirmatory work only: researcher-approved hypothesis, motivation, measurement, falsifier, decision thresholds and design, recorded before the confirmatory run.
+- Question, purpose, owner and experiment ID.
+- Result class: formal derivation, exploratory experiment, AI-generated candidate hypothesis, researcher-approved hypothesis, confirmatory experiment or adjudicated claim.
+- Inputs, source identities, selection and exclusion rules, units and calibration.
+- Analysis, configuration, dependencies and seeds where relevant.
+- Measurements, controls, expected evidence and resource limits.
 
-AI-generated predictions, thresholds and proposed analyses remain exploratory until explicitly approved by the human researcher. A frozen commit, hash or successful run is not by itself preregistration. Record prior access to relevant data and results, the approved plan version, approval time, and any registration identifier. A plan committed before a hosted run does not establish that no earlier analysis occurred. For a confirmatory claim, distinguish prior exploration from the observations or tests reserved for confirmation; use a suitable independent, time-stamped registration when required or warranted. Do not retrospectively promote exploratory outcomes to confirmatory evidence.
+Justify the design for the intended claim. Consider alternative explanations, baselines, sample size, measurement reliability, bias and uncertainty. Use appropriate controls and statistical methods; no single procedure suits every discipline.
 
-Justify the design for the intended claim: relevant alternatives and baselines, measurement reliability, sampling or number of trials, controls, and sources of bias or uncertainty. Choose statistical tools appropriate to the question; randomization, blinding, power calculations, covariance, sensitivity checks, held-out observations and multiple-comparison adjustments apply where relevant, not universally. Report important deviations and why they occurred. A reproducible calculation can still support an invalid inference.
+For confirmatory work, obtain explicit human approval of the hypothesis, motivation, measurements, falsifier, decision thresholds and design before the test. Record the approved version, time, prior access to relevant data/results and registration identifier if applicable. Reserve appropriate tests or observations for confirmation. Use independent timestamped registration when required or warranted.
 
-## 4. Data locality and provenance
+AI proposals and thresholds remain exploratory until approved. A frozen commit alone is not preregistration. Never relabel an exploratory result as confirmatory after the fact. Record deviations.
 
-Choose the lightest reproducible means of obtaining an input:
+## 4. Data and provenance
 
-| Input | Method |
-|---|---|
-| Small, redistributable fixture | Vendor in the repository, with provenance and license. |
-| Independently versioned, reasonably sized dataset repository | Pin a Git submodule to a specific commit; verify the checked-out revision and consumed data files. |
-| External downloadable file | Record the source/version and expected SHA-256 in a small input index; download and verify before analysis. |
-| Large scientific archive | Fetch only specified files, cutouts or subsets on an ephemeral runner. |
-| Mutable catalog or query service | Record exact query, release/version, retrieval time, returned identifiers and content digests. Retain the selected input when legally and practically possible. |
+Choose the smallest reproducible input:
 
-A Git submodule pins a Git tree, not necessarily the external data it references. Record the upstream URL, commit, relative file paths and actual input digests in the run receipt; compare against the expected identity before analysis. A source-code hash alone does not identify the data used. On a cache hit, check the same identity and integrity conditions as on a fresh download. LFS objects and upstream downloads need their own integrity and availability checks. A URL alone is not a dataset pin. Distinguish an upstream published checksum from a digest computed after acquisition; the latter identifies bytes but does not authenticate their origin.
+- **Small original or redistributable file:** store it with its source and license.
+- **Git-hosted dataset:** pin a submodule to a commit.
+- **External file:** record the URL, version and expected digest; verify after fetching.
+- **Scientific archive:** fetch only the specified products or subsets on the remote runner.
+- **Mutable service:** record the query, version, retrieval time, selected IDs and digests. Retain the selected input if needed and permitted.
 
-Do not duplicate a large public archive merely to make the research repository self-contained. Do not silently replace unavailable inputs or commit large blobs unnecessarily. Respect access, licensing and redistribution restrictions. If exact historical data cannot be retrieved, record the resulting limit on replayability. Cite the original data producer and version-specific DOI, archive identifier or equivalent stable reference when available; a distributor's Git commit identifies the copy, not necessarily the original scientific release. Preserve units, calibration, relevant selection metadata and licenses. Reuse upstream FAIR metadata rather than duplicating the archive. For original data or derived artifacts supporting new claims, provide suitable metadata, access conditions and durable, citable versions; use field-appropriate formats and repositories where necessary.
+Cite the original producer and version-specific DOI or archive ID where available. Preserve source metadata, units, calibration, access terms and attribution. Use upstream archives rather than duplicating them. Make original data and derived evidence findable and reusable, subject to access rights.
 
-## 5. Hosted execution
+Check actual consumed files against expected identities before analysis, including on cache hits. For submodules, verify the checkout, paths and file digests; Git tree pins do not necessarily identify LFS objects or external downloads. A code hash is not a data hash. A digest computed after acquisition identifies bytes but does not authenticate their origin.
 
-1. Commit the contract, code and input manifest. Review the diff in the browser.
-2. Dispatch a workflow against that revision, or use a narrowly scoped automatic trigger for experiment changes.
-3. Check out pinned code and required submodules; resolve the declared environment. Preflight verifies input availability, identity, schema, units and resource constraints before scientific analysis.
-4. Fetch or extract only the necessary inputs. Run the same analysis CLI used for local reproduction.
-5. Validate outputs mechanically, generate the receipt and publish a compact artifact bundle. Preserve useful failure diagnostics even if analysis fails.
-6. Review the run and its evidence on the phone. Record the scientific disposition and any next experiment as a new versioned contract.
+Do not silently substitute unavailable inputs. Separate discovery from exact replay. If expected bytes cannot be recovered, report the limitation. A changed input or reduction is a new test, not exact replay.
 
-Pin dependencies and workflow actions where feasible. Record effective runner/environment versions, because hosted images can change. Use minimal permissions, read-only data credentials where required, and no secrets in public logs or bundles. Never execute untrusted contribution code with privileged credentials. Enforce time, storage, download and job-count bounds; stop rather than silently widen the experiment.
+## 5. Execution
 
-A failed preflight is an execution finding, not a negative scientific result. A successful preflight or green workflow is not a positive scientific result.
+- Review and commit the plan, code and input manifest.
+- Run against the intended revision, using manual or narrowly scoped automatic triggers.
+- Verify input identity, schema, units and resource limits before analysis.
+- Pin dependencies and actions where feasible; record effective versions.
+- Use least privilege. Keep secrets out of code, logs and evidence; never give privileged credentials to untrusted code.
+- Bound time, transfer, storage, cost and run count. Count retries and partial downloads.
+- Validate outputs, emit a receipt and retain useful failure diagnostics.
+- Review the evidence and record the scientific disposition.
 
-## 6. Evidence bundle and claim firewall
+Failed preflight is not a negative scientific result. A valid counter-result is not an execution failure.
 
-A useful evidence bundle is small enough to inspect without downloading the source archive. The following names describe a recommended portable interface, not a claim that every historical repository already uses this layout.
+Before retrying, record the failed stage, diagnostic, repair and what changes. Retry transient failures within budget. Version design changes; obtain renewed approval for changed confirmatory designs. Stop when further runs are unlikely to add useful evidence.
 
-```text
-bundle/
-  summary.md               # question, result, limitations, next decision
-  manifest.json            # commit, run, inputs, environment, configuration
-  results.csv or .json      # measured quantities and units
-  plots/                   # readable figures, where useful
-  validation_summary.json  # checks, scope, pass/fail and failure details
-  SHA256SUMS               # integrity of delivered files (excludes itself)
-```
+## 6. Evidence
 
-Include notebooks, certificates, independent check outputs or other domain-specific evidence when they add value. Record the workflow run URL or ID, commit, dataset IDs, source URLs, acquisition queries, checksums, dependency versions and command line sufficiently to attempt replay. State whether results are bitwise deterministic or reproducible only within a declared tolerance. Document missing data and failed checks. For exploratory work, preserve negative outcomes and unproductive candidates alongside positive findings.
+Keep a compact, phone-readable bundle. Suggested files:
 
-Hosted artifacts may expire. Retain the compact evidence supporting durable claims in a versioned repository, archival release or appropriate durable research archive, subject to data rights. Record where it lives. Transient bulk downloads need not be retained if their provenance and retrievability suffice; otherwise qualify the reproducibility claim.
+- `summary.md`: question, result and limits.
+- `manifest.json`: run, code, inputs and environment.
+- `results.csv` or `results.json`: values and units.
+- `validation_summary.json`: checks and scope.
+- `SHA256SUMS`: evidence file digests.
+- Plots, notebooks or proof artifacts if useful.
 
-A receipt certifies only the checks actually performed. List their scope and distinguish successful execution, known-answer or invariant checks, input verification, and scientific controls; a generic no-exception check is not numerical or scientific validation. Bind source and consumed inputs separately to the execution record. An unsigned JSON receipt is a record of checks, not independently authenticated proof that a run occurred. A checksum verifies integrity, not scientific validity. A formal proof certifies its stated proposition under its assumptions, not its correspondence to a physical system. Scientific interpretation, measurement validity, external correspondence and claim adjudication remain separate.
+Record the run ID/link, command, versions, expected and actual inputs, measurements, controls, missing evidence and validation results. Declare exact or tolerance-based replay; record unavailable inputs. Preserve contrary results and failed attempts.
 
-## 7. Human and AI roles
+State what each check establishes: execution, input identity, numerical/invariant validation or scientific controls. A no-exception check is not numerical validation. An unsigned receipt is not independent attestation. Hashes establish integrity, not scientific truth. A formal proof establishes its stated proposition under its assumptions, not its correspondence to a physical system.
 
-AI may propose experiments, inspect public code, write scripts, find defects, explain evidence and assist with formal verification. The human researcher retains authority over hypotheses, measurement choices, falsifiers, confirmatory thresholds and adjudicated claims.
+Save evidence supporting durable claims before temporary artifacts expire. Use a versioned repository or appropriate archive with rights and citation information. Retain raw inputs only when needed and permitted.
 
-Historically the workflow sometimes used several model roles (compiler/router, skeptic, verifier and explainer). These are optional aids, not independent scientific evidence merely because different models agree. Prefer mechanical checks and independent data or implementations when a claim requires independent verification. Disclose material AI involvement: tools or model versions when known, roles in design, code, analysis and interpretation, and how their contributions were checked. Do not infer independence from different assistant names. An AI-free deterministic execution path does not imply an AI-free research design. Full chat logs are not required; do not disclose private content to document AI use.
+## 7. Research judgment
 
-Use computational restraint. Prefer a small, interpretable experiment to an expensive sweep whose results cannot be meaningfully inspected. Expand only when a documented question or failure justifies the expense.
+The researcher approves hypotheses and confirmatory design, reviews evidence and decides which claims are warranted. AI may propose, implement, critique and explain. Disclose material AI involvement, tools or versions when known, and how work was checked. Agreement among models is not independent evidence.
 
-## 8. Domain independence
+Distinguish measurement uncertainty, computational error, variation across observations and competing explanations. Distinguish reproduction using the same data, replication using new data, and generalization beyond the studied setting.
 
-Phone Science is a general research methodology, not a commitment to any particular scientific theory or program. A participant can reproduce a historical analysis, collect fresh observations, or investigate a new question. Clearly distinguish those activities. The [Galileo example](examples/first-experiment/README.md) offers a first exercise with historical data and an optional independent physical replication.
+Apply the field's ethics, safety, consent, privacy, licensing and reporting requirements. Obtain necessary permissions or qualified review before work involving people, animals, hazardous materials or sensitive data/environments. Phone Science grants no authorization.
 
-Before collecting, accessing or sharing data, check applicable ethics, safety, consent, privacy and data-use requirements. Research involving people, animals, hazardous materials or sensitive environments may need qualified supervision and independent review or permission. Phone Science supplies no such authorization. Follow the reporting and review standards appropriate to the discipline. Invite independent review; distinguish reproducing an analysis on the original data from replication with new data and from generalizing beyond the studied setting.
+Use the smallest useful test. Expand only for a documented question or failure. Invite independent review where appropriate.
 
-## 9. Historical lineage and reference implementations
+## 8. Acceptance criteria
 
-See [Reference implementations and audit](guides/REFERENCES.md) for public repository files retrieved on December 10, 2026, and their Git blob identifiers. Notebook Compiler supplies the hosted CLI pattern; ja-orbit-03 demonstrates a pinned upstream data submodule; Planck Operator Prism demonstrates externally acquired multi-gigabyte inputs; ApparentOrigin demonstrates bounded acquisition, statistical controls and a scientific counter-result recorded after a pre-run plan. The audit checks selected artifacts, arithmetic and hosted-run chronology, not every historical execution or scientific inference.
+From a browser, a researcher can:
 
-The method is consistent with selected practices in the [National Academies' reproducibility and replicability report](https://www.nationalacademies.org/read/25303/chapter/3), [TOP guidelines](https://www.cos.io/initiatives/top-guidelines), [FAIR principles](https://doi.org/10.1038/sdata.2016.18) and [ALLEA research integrity code](https://allea.org/portfolio-item/european-code-of-conduct-2023/). These are references for applying appropriate standards, not accreditation or a claim of full compliance.
+- Inspect the plan and intended inputs.
+- Initiate bounded, versioned execution.
+- Identify actual inputs or limits on verification.
+- Inspect results, failures and provenance.
+- Distinguish execution validity from scientific claims.
+- Direct replay without conversational memory or a particular assistant.
 
-## 9A. Inquiry, replay and retries
+For template acceptance, test a fresh project on a phone: setup, README editing, Galileo, evidence retention and a small original study. Record missing steps and assistance needed by an independent beginner. Approval of the method is separate from usability evidence.
 
-Separate discovery from exact replay. Discovery may query a mutable archive and select products by declared rules. Exact replay must compare actual input hashes to expected hashes, not merely record new hashes. A changed reduction may justify a new experiment, not silently replace the input of an old one. A scientifically negative result should pass execution checks if the analysis is valid.
+## Standards
 
-Before retrying after failure, record the failed stage, observed diagnostic, proposed repair and what it changes. An unchanged retry is justified for a diagnosed transient failure and must stay within the run budget. A scientific design change requires a new contract revision; a changed confirmatory design requires renewed human approval. Stop if further retries are unlikely to add actionable evidence.
+Use relevant disciplinary standards. General references:
 
-Treat the evidence bundle as a representation of the run, not the run itself. Check that a reader can identify inputs, distinguish validity from outcome, inspect relevant controls and direct an independent replay. When that cannot be done, mark the missing evidence rather than declaring the result certified.
+- [National Academies: reproducibility and replicability](https://www.nationalacademies.org/read/25303/chapter/3)
+- [TOP: transparency and openness](https://www.cos.io/initiatives/top-guidelines)
+- [FAIR: data stewardship](https://doi.org/10.1038/sdata.2016.18)
+- [ALLEA: research integrity](https://allea.org/portfolio-item/european-code-of-conduct-2023/)
 
-## 10. Minimal acceptance criteria
-
-An experiment qualifies as Phone Science when a researcher can, from an ordinary browser:
-
-- Identify the experiment contract and inspect what will run.
-- Initiate a bounded execution against a versioned revision without a local scientific runtime.
-- Identify the exact inputs used, or the documented limits on their retrieval and verification.
-- Inspect a compact result or failure record and its provenance.
-- Distinguish execution validity, evidence and scientific claims.
-- Direct an independent replay without relying on conversational memory or a particular AI assistant.
-
-The objective is not to automate away scientific judgment. It is to make that judgment possible without owning or operating the entire computational infrastructure.
-
-For the PhoneScience template itself, final acceptance should exercise a new project created from the native template: replace its front page, follow the setup guide, run the historical example, retain and inspect its evidence, and complete a small original study. An independent beginner must be able to distinguish successful execution from a scientific conclusion. Record missing steps, failed attempts, and any assistance the guides did not provide. A successful pilot does not validate every future research project.
+These guide practice; they do not confer certification.
