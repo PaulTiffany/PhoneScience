@@ -12,7 +12,7 @@ Phone Science is a methodology for inspectable, reproducible computational resea
 - [Three beginner walkthroughs](guides/WALKTHROUGH.md) — read a real result without an account, analyze Galileo’s historical measurements, or contribute a question.
 - [First experiment](examples/first-experiment/README.md) — Galileo’s rolling-ball experiment, using historical measurements or your own observations.
 
-- [Learn with an AI tutor](guides/AI_TUTOR.md) — a copyable prompt and teaching protocol for any assistant.
+- [Learn with an AI tutor](AGENTS.md) — a copyable prompt and teaching protocol for any assistant.
 
 You do not need an AI subscription to read the public guides or follow the browser-only practice route. No one should share passwords or authentication codes with an assistant.
 
