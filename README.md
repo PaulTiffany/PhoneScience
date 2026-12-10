@@ -1,33 +1,36 @@
 # Phone Science
 
-**Research from your phone. No programming experience required.**
+**Do science from your phone. No coding skills needed.**
 
-Phone Science is a methodology for inspectable, reproducible computational research using an ordinary browser or phone. Hosted data and compute are instruments; the researcher retains scientific judgment. No custom service, local workstation, or permanent agent is required.
+Have a question about the world? With Phone Science, you can test an idea, study the results, and share what you learn. A computer somewhere else can do the math while you use your phone. You decide what the results mean.
+
+You can use an AI assistant to help, but you do not need one.
 
 ## New here?
 
-**[START HERE — your first steps](START_HERE.md)**
+**[Start here](START_HERE.md)**
 
-- [Set up your phone and GitHub account](guides/SETUP.md) — including two-factor authentication and optional ChatGPT or Claude connections.
-- [Three beginner walkthroughs](guides/WALKTHROUGH.md) — read a real result without an account, analyze Galileo’s historical measurements, or contribute a question.
-- [First experiment](examples/first-experiment/README.md) — Galileo’s rolling-ball experiment, using historical measurements or your own observations.
+- [Set up your phone](guides/SETUP.md) — get a free GitHub account and keep it safe. Connect ChatGPT or Claude if you wish.
+- [Try your first experiment](guides/WALKTHROUGH.md) — study Galileo's rolling ball, run a test, or share a question.
+- [Galileo's experiment](examples/first-experiment/README.md) — use his recorded numbers or measure a rolling ball yourself.
+- [Learn with an AI tutor](AGENTS.md#start-a-lesson) — copy a message to your favorite AI.
 
-- [Learn with an AI tutor](AGENTS.md) — a copyable prompt and teaching protocol for any assistant.
+You can read the guides without an account. You do not need to pay for AI to take the first lesson. Never share passwords or sign-in codes with an AI.
 
-You do not need an AI subscription to read the public guides or follow the browser-only practice route. No one should share passwords or authentication codes with an assistant.
+## For research teams
 
-## Research methodology
+- [Methodology](PHONE_SCIENCE.md) — rules for sound, repeatable research.
+- [Researcher guide](guides/RESEARCHER.md) — plan, run, and review a test.
+- [Maintainer guide](guides/MAINTAINER.md) — set up tools for a research project.
+- [Past projects and source review](guides/REFERENCES.md) — examples and lessons learned.
+- [Experiment plan](templates/EXPERIMENT.md) and [result record](templates/RECEIPT.md) — forms you can reuse.
 
-- [Methodology](PHONE_SCIENCE.md) — normative principles and claim firewall.
-- [Researcher guide](guides/RESEARCHER.md) — ask, dispatch, inspect, adjudicate, iterate.
-- [Maintainer guide](guides/MAINTAINER.md) — connect data and execution without reinventing the CLI.
-- [Reference implementations and audit](guides/REFERENCES.md) — public-source examples and remaining gaps.
-- [Experiment contract](templates/EXPERIMENT.md) and [run receipt](templates/RECEIPT.md) — copyable protocols.
-
-A green check does not mean a hypothesis is true. A result is not complete until its evidence and limitations can be inspected without reconstructing the originating conversation.
+A green check means the computer finished its checks. It does not mean your idea was right. Keep the evidence so someone else can check your work.
 
 ## Status and license
 
-Research lineage: Paul Carver Tiffany III, May 2026 onward. Methodology v0.2 remains a proposed research protocol pending researcher approval. The beginner example is a manual-only historical-data analysis and optional household replication workflow; a successful hosted run has not yet been independently verified. No automatic research jobs are enabled.
+Phone Science grew out of Paul Carver Tiffany III's research, starting in May 2026. We aim to develop Phone Science itself from a phone.
 
-[MIT License](LICENSE) — Copyright (c) 2026 Paul Carver Tiffany III. Third-party materials and upstream scientific data retain their original rights and terms.
+Methodology v0.2 is a draft for researcher approval. The Galileo lesson can be started by hand, but we have not yet verified a successful hosted run. No research jobs run on their own.
+
+[MIT License](LICENSE) — Copyright (c) 2026 Paul Carver Tiffany III. Data and other work from outside this project keep their original rights and terms.
