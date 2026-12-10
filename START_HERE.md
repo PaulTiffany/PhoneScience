@@ -1,32 +1,32 @@
-# Start here — no technical experience required
+# Start here
 
-You do not need to know how to program, own a computer, or understand Git to participate in Phone Science. A smartphone with a browser is enough to begin. You may also use a tablet or laptop.
+You can do science with a phone. You do not need to know how to code. A tablet or a laptop works, too.
 
-Phone Science lets you ask a question, use a remote computer to carry out a documented experiment, and inspect what happened. An AI assistant is optional: it can explain or prepare work, but you are the person who decides what the evidence means.
+Start with a question. Let a remote computer help with the math. Look at the results and decide what they mean. An AI can help you at each step, but you are in charge.
 
-## Choose your starting point
+## What would you like to do?
 
-| I want to… | Start with |
+| I want to… | Start here |
 | --- | --- |
-| See what Phone Science is, without creating an account | [Walkthrough 1: read a result](guides/WALKTHROUGH.md#1-read-a-real-result-no-account-required) |
-| Have an AI assistant guide me step by step | [AI tutor guide](AGENTS.md) |
-| Set up my phone and connect an assistant | [Setup guide](guides/SETUP.md) |
-| Run my first experiment without programming | [Walkthrough 2: run the practice experiment](guides/WALKTHROUGH.md#2-run-the-practice-experiment) |
-| Contribute a question rather than write code | [Walkthrough 3: contribute an idea](guides/WALKTHROUGH.md#3-contribute-an-idea) |
-| Develop my own research infrastructure | [Maintainer guide](guides/MAINTAINER.md) |
+| Try a lesson without an account | [Read Galileo's results](guides/WALKTHROUGH.md#1-read-a-real-result-no-account-required) |
+| Learn with help from an AI | [Copy a message for your AI](AGENTS.md#start-a-lesson) |
+| Set up my phone | [Setup guide](guides/SETUP.md) |
+| Run my first test | [Run the experiment](guides/WALKTHROUGH.md#2-run-the-practice-experiment) |
+| Share a science question | [Share an idea](guides/WALKTHROUGH.md#3-contribute-an-idea) |
+| Set up tools for a research team | [Maintainer guide](guides/MAINTAINER.md) |
 
-## Five words you will encounter
+## Five useful words
 
-- **GitHub:** a website where research files and their change history can live.
-- **Repository (repo):** a project's folder on that website, with its history.
-- **Commit:** a saved version of changes, like a dated edition of a document.
-- **Workflow / run:** instructions for a remote computer, and one execution of those instructions.
-- **Receipt:** a record of what was measured, what was checked and what remains uncertain.
+- **GitHub:** A website where you can store and share your work.
+- **Repository (repo):** A project folder on GitHub. It keeps a history of changes.
+- **Commit:** A saved change to a project.
+- **Workflow / run:** A set of steps for a computer. A run is one time the computer follows those steps.
+- **Receipt:** A record of what the computer did and what it found.
 
-You don't have to remember these words before beginning. The guides explain them in context.
+You do not need to learn these words by heart. We will use them as we go.
 
-## The first lesson
+## Your first lesson
 
-A computer can successfully finish an experiment that disproves your expectation. The green check means the procedure completed according to its checks; it does not mean the idea was right.
+A test can run just fine and show that your idea was wrong. That is still a useful result.
 
-When you are ready, the [researcher guide](guides/RESEARCHER.md) and [methodology](PHONE_SCIENCE.md) explain the fuller practice. There is no examination or requirement to complete every guide.
+When you are ready, read the [researcher guide](guides/RESEARCHER.md) or the [rules for research](PHONE_SCIENCE.md). You can stop at any point and come back later.
