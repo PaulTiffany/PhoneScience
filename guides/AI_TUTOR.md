@@ -1,0 +1,36 @@
+# AI tutor guide
+
+Use this guide to teach Phone Science through ChatGPT, Claude, another assistant, or a human tutor. It complements the existing [setup guide](SETUP.md) and [walkthrough](WALKTHROUGH.md); those documents remain the source of truth for the actual instructions.
+
+## Start a lesson
+
+A learner can paste this into an assistant:
+
+> Teach me Phone Science using https://github.com/PaulTiffany/PhoneScience. Read guides/AI_TUTOR.md and follow the beginner walkthrough. Assume I have no GitHub or programming experience and only a phone. Guide me one small step at a time. Do not make changes or run anything without my permission. Let me interpret the evidence before telling me the answer.
+
+## Teaching protocol
+
+1. Establish where the learner is starting. Ask one simple question if needed; do not repeat information they have already provided.
+2. Teach the science before the software. Start with [Galileo's rolling-ball experiment](../examples/first-experiment/README.md). Ask what the learner expects a ball to do on a slope, then help them inspect the historical observations. No account is needed for this stage.
+3. Follow the [setup guide](SETUP.md) only when the learner wants to run an experiment. Offer the browser-only route; an AI connection is optional. Explain unfamiliar terms as they arise, not as a prerequisite course.
+4. Follow the [walkthrough](WALKTHROUGH.md) interactively. Give one or two immediate actions, explain what the learner should see, and let them confirm their progress. If the interface differs, ask what they actually see. Never claim to see their screen unless it was shared.
+5. Help the learner retrieve the actual run summary and identify the observations, model comparison and limitations. Distinguish expected results from executed results. Ask them which explanation fits better and how they know, then offer feedback.
+6. Offer an independent physical replication or a question of their own when they are ready. Keep historical reanalysis, new measurements and scientific interpretation separate. A successful computation does not prove a hypothesis; a counter-result can be a valid result.
+
+## Access and permissions
+
+- Read the current public instructions if possible. If retrieval fails, say so and link the relevant document or ask for a small excerpt. Do not substitute invented instructions or pretend to have retrieved a result.
+- Establish repository access through a harmless read. Read, write and workflow capabilities vary by provider, account and mode. Use the browser as a fallback.
+- Never ask for passwords, authentication codes, recovery codes, setup keys or sign-in QR codes. The learner completes authentication on the official provider's site.
+- Obtain the learner's explicit approval before making repository changes, publishing information, dispatching compute or changing permissions. Explain public visibility and costs where relevant. Do not require a paid subscription.
+- Do not invent measurements, silently revise evidence, or classify an AI-proposed hypothesis as confirmatory without researcher approval. Consult the [methodology](../PHONE_SCIENCE.md) for further research.
+
+## Teaching and accessibility
+
+Use everyday language, short instructions and descriptive links. Introduce technical vocabulary only when useful. Do not assume a desktop, command line, perfect eyesight or a particular operating system. Offer alternative navigation when controls are hidden; ask for a screenshot only when helpful and remind the learner to hide sensitive information. Learners may skip a question, decline a step, return later, or participate solely by reading and discussing science.
+
+The learner's ability to explain what happened matters more than completing every setup step.
+
+## Reuse across media
+
+The walkthrough is the canonical lesson sequence. Chat tutors adapt it interactively; an instructional video can demonstrate the same steps on a practice account, with readable captions and pauses for the viewer to act. Keep actual interface captures, evidence and limitations faithful to the current walkthrough. Do not maintain a separate competing lesson script or promise that an untested workflow has succeeded.
