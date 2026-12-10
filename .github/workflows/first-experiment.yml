@@ -2,6 +2,17 @@ name: First Phone Science experiment
 
 on:
   workflow_dispatch:
+    inputs:
+      distances:
+        description: "Optional: your own 4–20 distances in cm, comma-separated; blank uses Galileo's data"
+        type: string
+        required: false
+        default: ""
+      interval:
+        description: "Seconds between your measurements (ignored for Galileo's data)"
+        type: string
+        required: false
+        default: "0.25"
 
 permissions:
   contents: read
@@ -15,7 +26,10 @@ jobs:
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
-      - name: Run the synthetic example
+      - name: Analyze recorded distances
+        env:
+          HOME_DISTANCES: ${{ inputs.distances }}
+          HOME_INTERVAL: ${{ inputs.interval }}
         run: python3 examples/first-experiment/experiment.py
       - name: Upload evidence
         if: always()
