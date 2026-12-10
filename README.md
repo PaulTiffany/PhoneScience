@@ -9,8 +9,8 @@ Phone Science is a methodology for inspectable, reproducible computational resea
 **[START HERE — your first steps](START_HERE.md)**
 
 - [Set up your phone and GitHub account](guides/SETUP.md) — including two-factor authentication and optional ChatGPT or Claude connections.
-- [Three beginner walkthroughs](guides/WALKTHROUGH.md) — read a real result without an account, run a tiny practice experiment, or contribute a question.
-- [First experiment](examples/first-experiment/README.md) — a synthetic example of what information rounding preserves and destroys.
+- [Three beginner walkthroughs](guides/WALKTHROUGH.md) — read a real result without an account, analyze Galileo’s historical measurements, or contribute a question.
+- [First experiment](examples/first-experiment/README.md) — Galileo’s rolling-ball experiment, using historical measurements or your own observations.
 
 You do not need an AI subscription to read the public guides or follow the browser-only practice route. No one should share passwords or authentication codes with an assistant.
 
@@ -26,6 +26,6 @@ A green check does not mean a hypothesis is true. A result is not complete until
 
 ## Status and license
 
-Research lineage: Paul Carver Tiffany III, May 2026 onward. Methodology v0.2 remains a proposed research protocol pending researcher approval. The beginner example is a manual-only teaching workflow; a successful hosted run has not yet been independently verified. No automatic research jobs are enabled.
+Research lineage: Paul Carver Tiffany III, May 2026 onward. Methodology v0.2 remains a proposed research protocol pending researcher approval. The beginner example is a manual-only historical-data analysis and optional household replication workflow; a successful hosted run has not yet been independently verified. No automatic research jobs are enabled.
 
 [MIT License](LICENSE) — Copyright (c) 2026 Paul Carver Tiffany III. Third-party materials and upstream scientific data retain their original rights and terms.
