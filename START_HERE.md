@@ -9,6 +9,7 @@ Phone Science lets you ask a question, use a remote computer to carry out a docu
 | I want to… | Start with |
 | --- | --- |
 | See what Phone Science is, without creating an account | [Walkthrough 1: read a result](guides/WALKTHROUGH.md#1-read-a-real-result-no-account-required) |
+| Have an AI assistant guide me step by step | [AI tutor guide](guides/AI_TUTOR.md) |
 | Set up my phone and connect an assistant | [Setup guide](guides/SETUP.md) |
 | Run my first experiment without programming | [Walkthrough 2: run the practice experiment](guides/WALKTHROUGH.md#2-run-the-practice-experiment) |
 | Contribute a question rather than write code | [Walkthrough 3: contribute an idea](guides/WALKTHROUGH.md#3-contribute-an-idea) |
