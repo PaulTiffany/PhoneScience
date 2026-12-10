@@ -1,4 +1,4 @@
-"""Compare two simple motion laws using historical or participant observations."""
+"""Compare two simple motion laws using historical or participant-supplied data."""
 import csv
 import hashlib
 import json
@@ -31,7 +31,7 @@ def load_input():
             raise ValueError("Use 4–20 distances and an interval from 0.001 to 10 seconds.")
         if any(not math.isfinite(v) or not 0 <= v <= 10000 for v in distances):
             raise ValueError("Distances must be numbers from 0 to 10000 cm.")
-        return [i * interval for i in range(1, len(distances) + 1)], distances, "Participant-supplied measurements; not independently authenticated", "seconds", "centimetres", None
+        return [i * interval for i in range(1, len(distances) + 1)], distances, "Participant-supplied data; may be measured or synthetic; not independently authenticated", "seconds", "centimetres", None
     digest = hashlib.sha256(source.read_bytes()).hexdigest()
     if digest != KNOWN_INPUT_SHA256:
         raise ValueError("The historical data file changed. Check its source before running.")
@@ -109,16 +109,16 @@ Each line gives the recorded distance and both models' guesses.
 
 {readings}
 
-How far off were the two guesses? (Error in {distance_unit}; smaller is better.)
+How far off were the two guesses? Root-mean-square error (RMSE) measures the size of the differences, giving larger misses more weight. Units: {distance_unit}. Smaller is better.
 
 - Steady-speed model: {linear_err:.6g}
 - Time-squared model: {square_err:.6g}
 
 **{verdict}** The computer used these same numbers to fit both ideas. It did not test them on new data. The test can finish even if the results go against your guess.
 
-If you used Galileo's numbers, you studied old data. You did not do a new physical test. If you entered your own numbers, the computer cannot check how you measured them.
+If you used Galileo's numbers, you studied old data. You did not do a new physical test. If you entered your own numbers, say whether they are measurements or made-up practice data. The computer cannot verify their origin.
 
-Method note: error is root-mean-square error on the fitted data, not a test on new observations. The tie limit only handles numerical rounding; it is not a scientific cutoff.
+Method note: RMSE is calculated on the fitted data, not on new observations. The tie limit only handles numerical rounding; it is not a scientific cutoff.
 
 Code revision: {result["commit"]}
 """

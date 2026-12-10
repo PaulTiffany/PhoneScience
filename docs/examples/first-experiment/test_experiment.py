@@ -43,6 +43,7 @@ class ExperimentTests(unittest.TestCase):
     def test_historical(self):
         result, summary = self.run_case()
         self.assertIn("**Time 1:** recorded 33; steady", summary)
+        self.assertIn("Root-mean-square error (RMSE)", summary)
         self.assertNotIn("| Recorded distance |", summary)
         self.assertEqual(result["distance"], [33, 130, 298, 526, 824, 1192, 1620, 2104])
         self.assertAlmostEqual(result["linear"]["rmse"], 269.76169, places=4)
@@ -50,7 +51,9 @@ class ExperimentTests(unittest.TestCase):
         self.assertEqual(result["smaller_in_sample_error"], "time squared")
 
     def test_steady_speed(self):
-        result, _ = self.run_case("1,2,3,4")
+        result, summary = self.run_case("1,2,3,4")
+        self.assertIn("Participant-supplied data; may be measured or synthetic", result["source"])
+        self.assertIn("made-up practice data", summary)
         self.assertEqual(result["smaller_in_sample_error"], "time")
         self.assertAlmostEqual(result["linear"]["rmse"], 0)
 

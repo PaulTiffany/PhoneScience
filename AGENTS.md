@@ -30,7 +30,7 @@ Develop PhoneScience from a phone using authorized remote tools. Do not confuse 
 
 ## Phone-first writing
 
-Use eighth-grade or simpler language for beginners. Define terms when needed. Use short paragraphs, wrapping lists, descriptive links and narrow figures; avoid wide tables and ASCII diagrams. Link to long code rather than embedding it. Check portrait layouts at 320–360 CSS pixels. Disclose untested rendering.
+Use eighth-grade or simpler language for beginners. Define terms when needed. Do not over-explain; expand when the learner asks or shows confusion. Use short paragraphs, wrapping lists, descriptive links and narrow figures; avoid wide tables and ASCII diagrams. Link to long code rather than embedding it. Check portrait layouts at 320–360 CSS pixels. Disclose untested rendering.
 
 Keep reusable instructions concise. Omit project history, implementation status, anecdotes and redundant rules; preserve audit history in Git. Keep relevant scientific limits and safety warnings with the affected task. A readability check is not a beginner usability test.
 

@@ -30,7 +30,7 @@ The [data file](galileo.csv) holds the same numbers as the table. See the source
 
 ## 2. Let the computer compare the ideas
 
-The computer makes a set of predictions for each idea. It checks how far each prediction is from the recorded numbers. The smaller the error, the better the fit to these numbers.
+The computer makes a set of predictions for each idea. It checks how far each prediction is from the recorded numbers. It reports root-mean-square error (RMSE), a measure of the size of the differences that gives larger misses more weight. Smaller is better.
 
 Follow the [first lesson](../../guides/WALKTHROUGH.md) to run the test. Leave the distances box empty to use Galileo's data. You do not need to write code, pay for data, or install any extra tools.
 

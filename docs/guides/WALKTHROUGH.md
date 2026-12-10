@@ -96,7 +96,7 @@ Can't find the button? Check that you are in your own copy and that Actions is e
 
 1. Open your finished run. Find its summary.
 2. Look at the readings. They show the recorded distances and two guesses for how the ball moves: steady speed and constant acceleration (speed that grows at a steady rate).
-3. Find the error for each guess. A smaller error means the guess is closer to the recorded numbers.
+3. Find the root-mean-square error (RMSE) for each guess. It measures the size of the differences, giving larger misses more weight. Smaller is better.
 4. Which guess fits better, or are they tied? How do you know? Save the link to your run and write down your answer.
 
 If the run fails, read the message for the step that failed. Look for a file named receipt.json in the evidence. It tells you which steps passed, failed or did not run. An AI can help explain it. Do not claim you got a science result if the test did not finish.
