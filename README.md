@@ -1,17 +1,31 @@
 # Phone Science
 
-**Proposed v0.2 — 2026-12-10 · Paul Tiffany research lineage · pending researcher approval**
+**Research from your phone. No programming experience required.**
 
-Conduct inspectable, reproducible computational research using an ordinary browser or phone as the control surface. Hosted data and compute are instruments; the researcher retains scientific judgment. No custom service, local workstation, or permanent agent is required.
+Phone Science is a methodology for inspectable, reproducible computational research using an ordinary browser or phone. Hosted data and compute are instruments; the researcher retains scientific judgment. No custom service, local workstation, or permanent agent is required.
 
-## Start here
+## New here?
+
+**[START HERE — your first steps](START_HERE.md)**
+
+- [Set up your phone and GitHub account](guides/SETUP.md) — including two-factor authentication and optional ChatGPT or Claude connections.
+- [Three beginner walkthroughs](guides/WALKTHROUGH.md) — read a real result without an account, run a tiny practice experiment, or contribute a question.
+- [First experiment](examples/first-experiment/README.md) — a synthetic example of what information rounding preserves and destroys.
+
+You do not need an AI subscription to read the public guides or follow the browser-only practice route. No one should share passwords or authentication codes with an assistant.
+
+## Research methodology
 
 - [Methodology](PHONE_SCIENCE.md) — normative principles and claim firewall.
 - [Researcher guide](guides/RESEARCHER.md) — ask, dispatch, inspect, adjudicate, iterate.
 - [Maintainer guide](guides/MAINTAINER.md) — connect data and execution without reinventing the CLI.
-- [Reference implementations and audit](guides/REFERENCES.md) — verified public-source examples and remaining gaps.
-- [Experiment contract](templates/EXPERIMENT.md) and [run receipt](templates/RECEIPT.md) — copyable, minimal protocols.
+- [Reference implementations and audit](guides/REFERENCES.md) — public-source examples and remaining gaps.
+- [Experiment contract](templates/EXPERIMENT.md) and [run receipt](templates/RECEIPT.md) — copyable protocols.
 
-The atomic unit is a versioned experiment contract, not a chat message or a workflow run. A result is not complete until its evidence and limitations can be inspected without reconstructing the originating conversation.
+A green check does not mean a hypothesis is true. A result is not complete until its evidence and limitations can be inspected without reconstructing the originating conversation.
 
-A working demonstration is not a certification that every scientific conclusion is correct. This kit is documentation, not an installed service, and has not been approved or deployed.
+## Status and license
+
+Research lineage: Paul Carver Tiffany III, May 2026 onward. Methodology v0.2 remains a proposed research protocol pending researcher approval. The beginner example is a manual-only teaching workflow; a successful hosted run has not yet been independently verified. No automatic research jobs are enabled.
+
+[MIT License](LICENSE) — Copyright (c) 2026 Paul Carver Tiffany III. Third-party materials and upstream scientific data retain their original rights and terms.
