@@ -1,6 +1,6 @@
 # Phone Science methodology
 
-**v0.4 — draft**
+**v0.4**
 
 ## 1. Purpose
 
