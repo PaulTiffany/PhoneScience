@@ -12,6 +12,8 @@ Start with a question. Let a remote computer help with the math. Look at the res
 | Learn with help from an AI | [Copy a message for your AI](../AGENTS.md#start-a-lesson) |
 | Set up my phone | [Setup guide](guides/SETUP.md) |
 | Start my own research project | [Create a project from the template](guides/WALKTHROUGH.md#a-make-your-own-copy-once) |
+| Change my project's front page | [Make the project yours](guides/WALKTHROUGH.md#make-the-project-yours) |
+| Plan my own science test | [Researcher guide](guides/RESEARCHER.md) |
 | Run my first test | [Run the experiment](guides/WALKTHROUGH.md#2-run-the-practice-experiment) |
 | Share a science question | [Share an idea](guides/WALKTHROUGH.md#3-contribute-an-idea) |
 | Set up tools for a research team | [Maintainer guide](guides/MAINTAINER.md) |

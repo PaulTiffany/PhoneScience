@@ -19,13 +19,55 @@ No account is needed for this part.
 
 1. Follow [steps 1 and 2 of the setup guide](SETUP.md) to get a GitHub account.
 2. Open [Create a project from PhoneScience](https://github.com/PaulTiffany/PhoneScience/generate). Or open [PhoneScience](https://github.com/PaulTiffany/PhoneScience) and tap **Use this template**, then **Create a new repository**.
-3. Choose your own account under **Owner**. Give your project a name, such as MyScience. Leave **Include all branches** unchecked.
-4. Choose **Public** for this free practice lesson, or **Private** if you want to restrict access. Private projects may have limits on free computer time. Keep private information out of public projects.
-5. Tap **Create repository** (or the create button on your screen). Check that the page shows your username and the project name you chose.
+![The green Use this template button with Create a new repository below it.](https://docs.github.com/assets/cb-76823/images/help/repository/use-this-template-button.png)
 
-You now have an independent project. You can change its top-level README to describe your own research. The lessons stay in the docs folder. Your own test plans go in experiments, and your results go in results.
+*Example from [GitHub Docs](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
+3. Choose your own account under **Owner**. Give your project a name, such as MyScience. Leave **Include all branches** unchecked.
+4. Choose **Public** if anyone may see your work, or **Private** if you want to limit who can see it. Private projects may have limits on free computer time. Keep private information out of public projects.
+5. Tap **Create repository from template**. Check that the page shows your username and the project name you chose.
+
+You now have your own project. Changes to it will not change PhoneScience. The lessons stay in the docs folder. Your own test plans go in experiments, and your results go in results.
 
 More help: [GitHub's template guide](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+
+### Make the project yours
+
+The README is the front page of your project. Change it to tell people what you want to study. You can do this now or after the Galileo lesson.
+
+1. Open your own project in GitHub. Check the name at the top. Do not edit the original PhoneScience project.
+2. Tap **Code** to see your files. Tap **README.md** in the main list, not the README inside docs.
+3. Tap the pencil icon near the top of the file to edit it. If you cannot see it, sign in, check that the project is yours, and try Desktop site in your browser.
+
+![The pencil edit button above a GitHub file, outlined in orange.](https://docs.github.com/assets/cb-47646/images/help/repository/edit-file-edit-button.png)
+
+*Example from [GitHub Docs](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
+4. Remove the old text in the editor. Copy the example below into the box. Change the title and question to your own. The # signs make headings. Keep the last three links.
+
+```markdown
+# My science project
+
+## My question
+
+Do plants grow better in daylight or under a lamp?
+
+## My work
+
+- [My experiments](experiments/README.md)
+- [My results](results/README.md)
+- [Phone Science guides](docs/README.md)
+```
+
+5. Tap **Preview** to check the page. Go back to **Edit** if you want to change it.
+6. Tap **Commit changes...** to save. Enter a short note such as "Add my research question". A commit is a saved change. In your own new project, choose to commit to the main branch if offered, then tap **Commit changes**. If GitHub requires a review instead, follow its prompts or ask your project owner for help.
+7. Return to your project's Code page. Your new front page should appear below the files. Try the link to the Phone Science guides.
+
+Keep the docs folder, LICENSE, AGENTS.md and .github folder. They hold the lessons, the license, the AI instructions and the steps for the remote computer.
+
+If your AI can edit files, give it your own project link and question. Ask for a draft of the root README that keeps the three links above. Read the draft before asking it to save. Check the saved page in GitHub.
+
+More help: [Edit a file on GitHub](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files).
 
 ### B. Start the test
 
@@ -72,7 +114,7 @@ Studying old numbers is not the same as doing the physical test yourself. Both c
 
 Follow the [setup guide](SETUP.md) to link your project. Then try:
 
-> Open my PhoneScience project. Help me read the results of my run. Tell me what you can see and what you cannot see. Ask me what I think the results mean.
+> Open my research project (I will give you its GitHub link). Help me read the results of my run. Tell me what you can see and what you cannot see. Ask me what I think the results mean.
 
 You can paste the summary or a screenshot if the AI cannot find it. Hide any private information. Never share sign-in or recovery codes.
 

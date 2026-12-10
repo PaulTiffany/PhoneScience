@@ -67,7 +67,7 @@ More help: [GitHub's 2FA guide](https://docs.github.com/en/authentication/securi
 
 You can [go right to the lesson](WALKTHROUGH.md) and use only your browser. If you want an AI to help, follow the steps for ChatGPT or Claude below.
 
-To link an AI, first [make your own copy of Phone Science](WALKTHROUGH.md#a-make-your-own-copy-once). Then return here. You can skip AI setup if the option is missing.
+To link an AI, first [make your own research project](WALKTHROUGH.md#a-make-your-own-copy-once). Then return here. You can skip AI setup if the option is missing.
 
 ## 4. Link ChatGPT to GitHub (optional)
 
@@ -106,7 +106,7 @@ More help: [Claude and GitHub](https://support.claude.com/en/articles/10167454-u
 | GitHub asks for a code. | Finish step 2 on GitHub. Do not send the code to your AI. |
 | AI cannot find my project. | Check the name and your [GitHub app settings](https://github.com/settings/installations). |
 | AI cannot read even a public file. | Open the file in your browser. Try linking the AI again in its settings. |
-| AI can read but cannot make changes. | Use GitHub in your browser or ask a trusted helper. |
+| AI can read but cannot make changes. | Use the [browser steps to edit a file](WALKTHROUGH.md#make-the-project-yours) or ask a trusted helper. |
 | AI asks for a password or a secret code. | Do not share it. Sign in on the official site yourself. |
 
 You can remove an AI's access without deleting your work. Check the AI's settings and your GitHub app settings.

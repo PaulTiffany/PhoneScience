@@ -1,30 +1,68 @@
-# Researcher guide — from a phone
+# Do your own research
 
-The browser is the control surface. Git stores the protocol and its revisions; a hosted runner executes it. An AI assistant can help, but the protocol must remain usable without that assistant.
+You have your own project on GitHub. Now use it to study a question that matters to you. If you need a project, [make one first](WALKTHROUGH.md#a-make-your-own-copy-once).
 
-## 1. Start a question
+## 1. Ask a question
 
-Copy `docs/templates/EXPERIMENT.md` into the research repository. A seed question alone is a legitimate contribution; it is not yet a runnable experiment. Identify what an observation could change about your judgment. Choose the smallest informative experiment. Approve the design explicitly before classifying a run as confirmatory. Exploratory runs may proceed under declared budgets without a directional hypothesis.
+Write down what you want to learn. Think of a test that could change your mind. Start small.
 
-## 2. Inspect and dispatch
+Your project has a folder called experiments. Put a plan for each test there. The [experiment plan](../templates/EXPERIMENT.md) can help you.
 
-1. Open the repository and review the contract, code diff, input identities and resource bounds. Ask an assistant to identify unsupported claims, changes to measurements and potential data leakage.
-2. Select the intended branch/revision. In GitHub's browser Actions page, choose the relevant workflow and **Run workflow** if manual dispatch is enabled and you have permission. Mobile UI availability varies; use the browser if necessary. A dispatch targets a branch or tag, so verify the resolved commit in the receipt. Automatic triggers are also permitted when scoped to relevant changes.
-3. Record the run URL. You do not need to keep the phone connected during execution.
-4. For a private repository, authenticate, review the compute allowance, and keep evidence private. Do not copy private material to a public repository for convenience.
+### Save a new plan
 
-## 3. Inspect the evidence
+1. Open your own project. Tap **Code**, then **experiments**.
+2. Tap **Add file**, then **Create new file**. If the button is hidden, try Desktop site in your browser.
+3. Name the file, such as `plant-light.md`. Write your question and plan in the box. You can paste a draft from your AI.
+4. Preview your work. Tap **Commit changes...**, write a short note about what you saved, and confirm. See the [front page editing steps](WALKTHROUGH.md#make-the-project-yours) for help.
 
-Open the completed run summary, then its artifacts or persistent receipt. Determine which stage actually completed. Compare observed values with the declared measurements and check controls and exclusions. Inspect important plots and underlying tables. A successful workflow is not a scientific confirmation; a negative result can be a successful workflow.
+Before a test, agree on what to measure and what a fair test looks like. Set limits on time, data and cost. Write down where the data come from, their units, and how to get the same data again. Check that you have the right to use them.
 
-If the evidence bundle is too large or inaccessible on a phone, request the specific missing table, provenance record or diagnostic rather than a new scientific conclusion. Do not substitute a model's description for evidence that was never retrieved.
+There are two ways to start:
 
-## 4. Adjudicate and iterate
+- **Explore:** Look at data or try a new idea. You may not know what to expect.
+- **Test a prediction:** Write down a prediction, why you expect it, how you will measure it, what would count against it, and any cutoffs for judging the result. You must approve this plan before running the test.
 
-Use `docs/templates/RECEIPT.md`. Record a disposition (exploratory finding, supports stated test, counter-result, inconclusive, or invalid/not executed), what the result does not establish, and a next question. Retain the receipt with the contract version and run reference. Record failures and changes, not only successful attempts. A changed scientific design is a new revision, not a repaired historical result.
+An AI can suggest a prediction. It is not an approved test until you approve those details. Do not turn an old exploratory result into a planned test after the fact.
 
-The researcher may stop, defer, or decide that a finding is not consequential. Further compute is not the default.
+## 2. Run your test
 
-## First practice run
+Your plan tells the computer what you want to do. It may still need code to run. You can ask an AI or teammate to write the code and set up a workflow (the steps the remote computer follows). Keep the code and plan in your project.
 
-Use the [Galileo rolling-ball walkthrough](WALKTHROUGH.md). Read the historical observations, run the analysis in your own project, and optionally collect new measurements. Do not confuse historical reanalysis with physical replication. A contrary outcome is not a software failure.
+Try asking an AI:
+
+> Read AGENTS.md in my research project and my experiment plan. Help me choose the smallest useful test. Explain what the computer will do and what it will cost. Show me the plan and any file changes before I approve them.
+
+1. Check the plan and changes to the code. Ask for an explanation if you do not understand a step. Check data rights, privacy, and costs.
+2. When the test is ready, open **Actions**, choose the right workflow and tap **Run workflow**. Choose the version of the project you want to test. See the [first lesson](WALKTHROUGH.md#b-start-the-test) for help.
+3. Open the run and save its link. Check the saved code version (commit) in the results. You can close your browser while the computer works.
+
+Keep private data and secret codes out of public projects. Check your free computer time and any charges before running a private project. If AI cannot run a test for you, use GitHub in your browser.
+
+## 3. Read what happened
+
+Open the run summary and any result files. Check that the computer got the right data and ran the steps you planned. Look at the numbers, units, tables and plots. Check any groups or other checks in your plan.
+
+Did the test finish? Did it answer your question? These are two different things. A green check does not mean your idea was right. A red X does not mean your idea was wrong.
+
+If you cannot find the evidence, ask for the missing file or error message. Do not accept a made-up answer in its place.
+
+## 4. Keep a record
+
+Open the results folder in your project. Create a new file, just as you did for your plan. Use the [result record](../templates/RECEIPT.md) if it helps.
+
+Write down:
+
+- Which plan and saved code version you used, and the run link.
+- Which data you used and what checks passed or failed.
+- What you measured, with units, and where to find the evidence.
+- What you learned, what you still do not know, and whether your test supports or goes against your prediction.
+
+If the test failed to run or the evidence is too weak to answer the question, say so. Keep results that go against your guess. Save useful evidence before temporary files expire. Keep small files others need to check your work, as long as you have the right to share them.
+
+## 5. Decide what to do next
+
+Do you need another test? If so, write down why. If you change the test plan, save a new version. If you change a planned prediction test, approve the new plan before running it. Keep the old results.
+
+It is fine to stop. More tests are not always better.
+
+For advanced research, see the [full research method](../PHONE_SCIENCE.md) and [maintainer guide](MAINTAINER.md).

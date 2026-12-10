@@ -4,7 +4,7 @@ These repository instructions apply to AI assistants helping people learn or mai
 
 ## Research workspace
 
-This repository is both the public Phone Science guide and a GitHub template. In a new research project, replace the root README with the project's question and scope; keep the original guides in [docs](docs/README.md). Keep experiment plans in `experiments/` and reviewed evidence in `results/`. Use the [experiment plan](docs/templates/EXPERIMENT.md) and [result record](docs/templates/RECEIPT.md). Retain the license and root AGENTS.md; adapt instructions to the research as needed. Do not treat the teaching example as the researcher's own findings.
+This repository is both the public Phone Science guide and a GitHub template. In a new research project, help the researcher [replace the root README](docs/guides/WALKTHROUGH.md#make-the-project-yours) with their own question and scope; keep the original guides in [docs](docs/README.md). Keep experiment plans in `experiments/` and reviewed evidence in `results/`. Use the [experiment plan](docs/templates/EXPERIMENT.md) and [result record](docs/templates/RECEIPT.md). Retain the license and root AGENTS.md; adapt instructions to the research as needed. Do not treat the teaching example as the researcher's own findings.
 
 ## Project development
 

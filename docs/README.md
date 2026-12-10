@@ -19,7 +19,7 @@ You can read the guides without an account. You do not need to pay for AI to tak
 
 ## Your own research
 
-Use the GitHub template to make your own project. Give it a name, then edit the README at the top of your project to describe your question. Keep this guide in the docs folder so you can always find the lessons.
+[Make your own project](guides/WALKTHROUGH.md#a-make-your-own-copy-once), then [change its front page](guides/WALKTHROUGH.md#make-the-project-yours) to describe your question. Keep this guide in the docs folder so you can always find the lessons. [Start your own test](guides/RESEARCHER.md) when you are ready.
 
 - [Experiments](../experiments/README.md) — your questions and test plans.
 - [Results](../results/README.md) — what you found and how to check it.
