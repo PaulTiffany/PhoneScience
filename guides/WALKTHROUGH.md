@@ -11,7 +11,7 @@ You can follow these steps with a phone. No coding skills are needed. You can do
 
 Ask your AI, if you use one: “Explain Galileo's experiment in simple words. Help me understand the numbers.”
 
-You just looked at a piece of real science. You did not need an account.
+No account is needed for this part.
 
 ## 2. Run the practice experiment
 
@@ -20,6 +20,11 @@ You just looked at a piece of real science. You did not need an account.
 1. Follow [steps 1 and 2 of the setup guide](SETUP.md) to get a GitHub account.
 2. Open [PhoneScience](https://github.com/PaulTiffany/PhoneScience).
 3. Look for **Fork** near the top. Tap it to make a copy of the project. If you cannot see it, try your browser's Desktop site option.
+
+![The Fork button near the top right of a GitHub project, outlined in orange.](https://docs.github.com/assets/cb-34352/images/help/repository/fork-button.png)
+
+*Example screen from [GitHub Docs: Fork a repository](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
 4. Choose your account as the owner. Keep the name PhoneScience, or pick a different name if that name is taken. Tap **Create fork**.
 5. Check that the page shows YOUR-USERNAME/PhoneScience (or the name you picked). This is your own copy.
 
@@ -28,9 +33,19 @@ You can change your copy without changing the original. It is public, so do not 
 ### B. Start the test
 
 1. In your copy, tap the **Actions** tab. This is where GitHub runs tests on its computers.
+
+![The Actions tab next to Code, Issues, Pull requests and Discussions, outlined in orange.](https://docs.github.com/assets/cb-12958/images/help/repository/actions-tab-global-nav-update.png)
+
+*Example screen from [GitHub Docs: Run a workflow](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
 2. If GitHub asks you to enable workflows, read the message. Enable them only for this practice copy if you are happy to do so.
 3. Choose **First Phone Science experiment**.
 4. Tap **Run workflow**. Keep the default branch, usually called main. Leave the distances box empty to use Galileo's numbers. Tap the button to start.
+
+![The Run workflow button above a list of runs, outlined in orange.](https://docs.github.com/assets/cb-52943/images/help/actions/actions-workflow-dispatch.png)
+
+*Example screen from [GitHub Docs: Run a workflow](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Your workflow has a different name.*
+
 5. A new run should show up. Tap it to see its progress. You can close your browser and come back later.
 
 The test has a five-minute time limit. It does not need any paid data. Standard GitHub computers are usually free to use for public projects. Check your account's billing settings before using a private project or a paid computer. Do not turn on paid compute for this lesson.
@@ -54,7 +69,7 @@ More help: [Download a result file](https://docs.github.com/en/actions/how-tos/m
 
 [Roll a ball down a ramp at home](../examples/first-experiment/README.md#3-optional-perform-the-experiment-yourself). Enter your own measured distances in the workflow, along with the time between each reading. Run it again. Leave the distances box empty only if you want to use Galileo's data.
 
-Studying old numbers is not the same as doing the physical test yourself. Both can teach you something. We have not yet checked a successful hosted run of this lesson.
+Studying old numbers is not the same as doing the physical test yourself. Both can teach you something.
 
 ### E. Learn with your AI (optional)
 
