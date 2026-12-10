@@ -40,6 +40,6 @@ A green check means the computer finished its checks. It does not mean your idea
 
 Phone Science is still being tested. We build it from a phone with help from remote tools.
 
-Methodology v0.2 is a draft. The Galileo example has software checks, but we have not yet verified a successful run on GitHub or completed a beginner trial. No research jobs run on their own.
+Methodology v0.2 is a draft. All six Galileo software checks passed on a separate computer. We have not yet verified a successful run on GitHub or completed a beginner trial. No research jobs run on their own.
 
 [MIT License](LICENSE) — Copyright (c) 2026 Paul Carver Tiffany III. Data and other work from outside this project keep their original rights and terms.

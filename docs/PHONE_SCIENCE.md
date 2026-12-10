@@ -3,7 +3,7 @@
 **Methodology v0.2 — draft for researcher approval, 2026-12-10**  
 **Research lineage:** Paul Tiffany, May–August 2026 and onward.
 
-**Implementation status:** The Galileo example has regression checks. Hosted execution, a fresh template-based project on a phone, and independent beginner trials remain open. Approval of the written method is separate from evidence of usability.
+**Implementation status:** On December 10, 2026, all six Galileo regression tests passed in an isolated Python environment using byte-for-byte copies from commit [22d4f69](https://github.com/PaulTiffany/PhoneScience/commit/22d4f690ecabad8b18247b2c2940bae9a856f83a) (Git blob hashes checked before execution). The tests cover the historical data, steady speed, acceleration, ties, eight invalid inputs and an altered historical data file. The workflow's fallback shell step was separately executed from the hash-checked YAML with simulated step outcomes: failure receipt, removal of stale results, evidence hashes and preservation of an existing receipt all passed. These are software checks, not GitHub-hosted runs. A fresh template-based project on a phone, hosted execution, independent AI tutoring and beginner trials remain open. Approval of the written method is separate from evidence of usability.
 
 ## 1. Purpose
 
