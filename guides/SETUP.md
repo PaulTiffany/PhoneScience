@@ -1,77 +1,87 @@
 # Set up Phone Science on your phone
 
-*Beginner guide · last reviewed 2026-12-10.*
+*Last reviewed: December 10, 2026.*
 
-You can read public research without signing in. To run experiments, save your own project or give an assistant access to it, follow the relevant steps below. You do not need Git, Python, a terminal, an API key, or a paid AI subscription just to begin with the browser-only route.
+You can read public research without an account. To run your own test, you will need a GitHub account. GitHub is a website that can store your work and run tests for you.
 
-## 1. Create your GitHub account
+You do not need to install coding tools or buy an AI plan for the first lesson.
 
-1. Open your ordinary phone browser (Chrome, Safari or equivalent).
-2. Visit [github.com/signup](https://github.com/signup). If you already have a GitHub account, [sign in](https://github.com/login) instead.
-3. Follow the sign-up prompts, choose a username you are comfortable sharing publicly, and verify your email. Choose the free account for the introductory exercise; do not purchase an upgrade just to follow this guide.
-4. Once signed in, tap your profile picture. Your username identifies your account; write it down. Your password is private.
+## 1. Get a GitHub account
 
-GitHub Mobile is optional. We use the browser because it exposes more of the controls needed for research. If a button is hidden on a narrow screen, try the browser's Desktop site option or rotate the screen. See [GitHub's account guide](https://docs.github.com/en/get-started/onboarding/getting-started-with-your-github-account).
+1. Open your phone's web browser, such as Chrome or Safari.
+2. Go to [github.com/signup](https://github.com/signup). If you have an account, [sign in](https://github.com/login).
+3. Choose a name you are happy to share in public. Follow the steps to set up a free account and check your email.
+4. Tap your profile picture to find your username. Write it down. Keep your password private.
 
-## 2. Enable two-factor authentication (2FA / MFA)
+You do not need the GitHub app. If you cannot see a button, turn your phone sideways or look for **Desktop site** in your browser menu.
 
-This is a second way for GitHub to verify that it is really you, even if someone knows your password. It is an important setup step, not a programming task.
+More help: [GitHub's account guide](https://docs.github.com/en/get-started/onboarding/getting-started-with-your-github-account).
 
-GitHub requires 2FA for some accounts and may block new app authorizations until it is enabled. During the Phone Science founding session on December 10, 2026, GitHub required this step when reconnecting ChatGPT. Other assistants that authorize through GitHub may encounter the same requirement. We have not established a separate universal Claude or ChatGPT MFA requirement for every account.
+## 2. Keep your account safe (2FA)
 
-1. Open [GitHub security settings](https://github.com/settings/security) while signed in.
-2. Find **Two-factor authentication** and choose the option to enable it.
-3. Choose a supported verification method. An authenticator app generates a short code that changes regularly; use a trusted app or password manager that supports this. Text messages may also be available in your country. GitHub's current options may differ by account.
-4. If using an authenticator on the same phone, look for GitHub's **setup key** alternative to scanning the QR code. Enter that key in the authenticator app yourself, then enter the generated code on GitHub.
-5. Save GitHub's recovery codes securely somewhere you can reach if you lose the phone, such as a secure password manager or an offline copy. Confirm that you saved them. Add a backup method if offered (for example, a passkey or security key).
-6. Finish the setup and return to GitHub.
+GitHub may ask you to prove who you are in a second way, not just with a password. This is called two-factor authentication, or 2FA. You may also see the term MFA.
 
-**Never give your password, verification code, recovery codes, authenticator setup key or sign-in QR code to an AI assistant, a collaborator, a repository or a chat.** Complete these steps yourself on the official website. If you lose access, use [GitHub's recovery instructions](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/recovering-your-account-if-you-lose-your-2fa-credentials).
+We needed to turn on 2FA when we linked ChatGPT to GitHub on December 10, 2026. Other AI tools may ask you to do the same. Follow the steps shown on your own screen.
 
-Official instructions: [configure GitHub 2FA](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication) and [mandatory 2FA](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/about-mandatory-two-factor-authentication).
+1. Open [GitHub security settings](https://github.com/settings/security).
+2. Find **Two-factor authentication** and turn it on.
+3. Choose a way to sign in. An authenticator app gives you a short code that changes often. Use a trusted app. GitHub may also offer text messages in your area.
+4. If you only have one phone, look for **setup key** instead of scanning the QR code. Enter the key in your authenticator app. Type the code it gives you into GitHub.
+5. Save your recovery codes in a safe place. You may need them if you lose your phone. Use a secure password manager or keep a private paper copy. Add a backup sign-in method if offered.
+6. Finish the setup.
 
-## 3. Choose how you will participate
+**Keep all passwords, codes, recovery codes, setup keys and sign-in QR codes private.** Never send them to an AI, another person, or a public project. Type them only into the proper sign-in or authenticator screen.
 
-- **Browser only:** continue directly to the [walkthrough](WALKTHROUGH.md). No AI connection is necessary.
-- **With ChatGPT:** sign into your own ChatGPT account and follow section 4.
-- **With Claude:** sign into your own Claude account and follow section 5.
+More help: [Set up 2FA](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication), [when it is required](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/about-mandatory-two-factor-authentication), and [recover a lost account](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/recovering-your-account-if-you-lose-your-2fa-credentials).
 
-The assistant's capabilities depend on the subscription, interface and permissions. Some can only read repository files; others can propose or make changes. Neither account creation nor repository creation implies that an AI can run workflows or publish files. Use the browser for any unsupported action. Never buy a subscription simply because an assistant suggests it; first verify what is needed.
+## 3. Choose whether to use AI
 
-## 4. Connect GitHub to ChatGPT (optional)
+You can [go right to the lesson](WALKTHROUGH.md) and use only your browser. If you want an AI to help, follow the steps for ChatGPT or Claude below.
 
-1. Open ChatGPT and its Settings. Select **Plugins**, then GitHub (some interfaces may use Apps or Connectors).
-2. Choose Connect and follow the GitHub authorization page. Confirm the correct GitHub username. If GitHub asks for MFA, complete it yourself using step 2.
-3. Select the repository or repositories you want to authorize. Start with your practice repository rather than granting access to every project. Do not authorize a private project unless its owner permits it.
-4. Return to ChatGPT. If GitHub is not available in your current chat, check the supported mode or use the browser-only path. The integration may take a little time to appear.
-5. Test with: “Read README.md in my GitHub repository USERNAME/PhoneScience. Tell me its title and link to the file. Do not change anything.” Replace USERNAME with your GitHub name after creating your practice copy in the walkthrough. If you have not made that copy yet, you can simply read the public original in your browser.
+First, make your own copy of Phone Science by following [section 2A of the lesson](WALKTHROUGH.md#a-make-your-own-copy-once). Then come back here to link your copy to your AI. If you do not see the option to link it, you can still do the lesson.
 
-If it claims to have read a file, ask for the exact repository and path and a link; compare it with the actual file. Do not assume that a plausible summary demonstrates live access.
+## 4. Link ChatGPT to GitHub (optional)
 
-OpenAI's [GitHub connection guide](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt) describes read access in ordinary ChatGPT; write capabilities differ by product surface. Codex or other supported workflows may offer additional operations. This project has observed successful file writes in a connected chat, but that is not a promise of the same capability for every user.
+1. Open ChatGPT and go to **Settings**.
+2. Find **Plugins** (sometimes called Apps or Connectors). Choose GitHub and tap Connect.
+3. GitHub will ask you to sign in and allow access. Check that you are using the right account. Complete any 2FA steps yourself.
+4. Choose your own PhoneScience project. Give access only to the projects you want the AI to use.
+5. Return to ChatGPT.
 
-Optional additional account security: [ChatGPT MFA](https://help.openai.com/en/articles/7967234-managing-multi-factor-authentication-mfa).
+Try this message. Put your own GitHub name in place of USERNAME:
 
-## 5. Connect GitHub to Claude (optional)
+> Read README.md in my GitHub project USERNAME/PhoneScience. Tell me the title and give me a link. Do not change anything.
 
-In a supported Claude chat, open the **+** menu and select **Add from GitHub**. Alternatively, use the GitHub connector in the account's connector settings or a supported project. Follow GitHub's sign-in and authorization prompts. Select only the repositories you intend to use. Paste the URL of your practice repository, add it, and ask Claude to explain README.md without changing it.
+Open the link to check the answer. If the AI cannot read the file, see section 6.
 
-Claude's ordinary chat integration primarily supplies repository context. Do not assume that it can commit files or run Actions; use the browser when needed. Claude Code is a different product surface and is not required for this introduction.
+Some versions of ChatGPT can read files but cannot change them or run tests. Do not assume your AI has those powers.
 
-See [Claude's GitHub integration guide](https://support.claude.com/en/articles/10167454-use-the-github-integration) and [connector guide](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities). This route is documented from provider instructions, not an independently tested Claude account setup.
+More help: [ChatGPT and GitHub](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt) and [ChatGPT account security](https://help.openai.com/en/articles/7967234-managing-multi-factor-authentication-mfa).
 
-## 6. If the connection fails
+## 5. Link Claude to GitHub (optional)
 
-| What you see | What to try |
+1. Open a Claude chat.
+2. Look for **Add from GitHub** in the + menu, or look for GitHub in the connector settings.
+3. Follow the GitHub sign-in steps. Choose only the projects you want Claude to read.
+4. Add the link to your own PhoneScience project. Ask Claude to read README.md and explain it.
+
+Claude may be able to read files without being able to change them or run tests. Use the browser if it cannot do something. You do not need Claude Code for the first lesson.
+
+We have not yet tested these Claude steps ourselves. More help: [Claude and GitHub](https://support.claude.com/en/articles/10167454-use-the-github-integration) and [Claude connectors](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities).
+
+## 6. Need help?
+
+| Problem | Try this |
 | --- | --- |
-| GitHub asks for a second verification | Complete step 2 on GitHub, not in chat. |
-| Assistant cannot find a repository | Check spelling, account, repository access and [installed GitHub apps](https://github.com/settings/installations). |
-| Even public files fail to load | Open the file in your browser; test a known public repository. Reconnect the assistant if necessary; a connector error is not proof of missing data. |
-| Assistant can read but not write | Use GitHub's browser editor or ask an authorized maintainer to apply a reviewed draft. |
-| Assistant asks for a secret or code | Do not share it. Use the official sign-in or account settings page. |
+| I cannot find a button. | Turn on Desktop site in your browser. |
+| GitHub asks for a code. | Finish step 2 on GitHub. Do not send the code to your AI. |
+| AI cannot find my project. | Check the name and your [GitHub app settings](https://github.com/settings/installations). |
+| AI cannot read even a public file. | Open the file in your browser. Try linking the AI again in its settings. |
+| AI can read but cannot make changes. | Use GitHub in your browser or ask a trusted helper. |
+| AI asks for a password or a secret code. | Do not share it. Sign in on the official site yourself. |
 
-To reconnect ChatGPT, open its GitHub plugin settings, disconnect and connect again if needed, then select authorized repositories. For Claude, use the relevant connector settings. Revoking one integration need not remove your GitHub files.
+You can remove an AI's access without deleting your work. Check the AI's settings and your GitHub app settings.
 
-Before connecting sensitive or private research, review both providers' data-use settings, repository permissions and collaboration agreements. Public GitHub content can be visible to anyone. Do not store personal records or confidential research in public repositories.
+Anyone may see a public GitHub project. Keep private files, personal information and secret codes out of it. Ask the owner before giving AI access to someone else's private work. Check the AI's data settings before sharing private research.
 
-**Setup is complete when you can sign into GitHub and open a known repository.** The AI connection is an optional additional test. Continue to [your first walkthrough](WALKTHROUGH.md).
+**You are ready when you can sign in and open your project.** You can use AI if you wish, but it is not required. [Try the first lesson](WALKTHROUGH.md).
