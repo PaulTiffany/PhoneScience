@@ -55,9 +55,9 @@ or under a lamp?
 
 ## My work
 
-- [My experiments](experiments/README.md)
-- [My results](results/README.md)
-- [Phone Science guides](docs/README.md)
+- [Tests](experiments/README.md)
+- [Results](results/README.md)
+- [Guides](docs/README.md)
 ```
 
 5. Tap **Preview** to check the page. Go back to **Edit** if you want to change it.
