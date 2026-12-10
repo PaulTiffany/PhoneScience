@@ -1,14 +1,14 @@
 # First experiment: Galileo's rolling ball
 
-**Does a ball roll at a steady speed, or does it pick up speed as it travels downhill?**
+**Does a ball roll at a steady speed, or does it pick up speed as it goes downhill?**
 
-Around 1604 Galileo investigated motion with a ball on a gentle slope. His later account in *Two New Sciences* (1638) describes timing repeated descents with a water clock. A gentle slope makes the motion slow enough to measure.
+About 400 years ago, Galileo studied a ball rolling down a slope. In his book *Two New Sciences* (1638), he described how he used a water clock to time the ball. A gentle slope made the ball move slowly enough to measure.
 
 ## 1. Read Galileo's numbers
 
-The accompanying [CSV file](galileo.csv) transcribes the eight cumulative distances associated with Galileo's notes, manuscript Gal. 72, folio 107 verso (Biblioteca Nazionale Centrale, Florence), as interpreted by historian Stillman Drake and reproduced in George Johnson's *The Ten Most Beautiful Experiments* (2008). The final entry 2104 is the corrected value; 2123 is also reported as the earlier inscription. We use 2104 and document the choice rather than concealing it. We have not independently transcribed the manuscript image or recovered all apparatus details.
+These numbers come from Galileo's notes, as read by a historian. They show how far the ball had gone at each tick of time. Each tick has the same length.
 
-| Equal time intervals elapsed | Total distance (historical points, or punti) |
+| Ticks of time | Total distance (points) |
 | ---: | ---: |
 | 1 | 33 |
 | 2 | 130 |
@@ -19,33 +19,52 @@ The accompanying [CSV file](galileo.csv) transcribes the eight cumulative distan
 | 7 | 1620 |
 | 8 | 2104 |
 
-If the ball travels at a steady speed, doubling the time doubles the distance. If its acceleration is constant and it starts from rest, doubling the time makes the distance four times as large. Which looks closer to these numbers? You do not need to know algebra to ask this question.
+Think about two ideas:
 
-## 2. Let the computer compare the explanations
+- If the ball moves at a steady speed, it goes twice as far in twice the time.
+- If its speed grows at a steady rate from rest, it goes four times as far in twice the time.
 
-The [analysis](experiment.py) fits each proposed relationship to the same observations, then reports how far its predictions are from the measured distances. The two relationships are distance = constant × time and distance = constant × time²; both start at zero and each has one fitted constant. Smaller root-mean-square error indicates a closer fit to these particular data, not proof that a model is universally true.
+Which idea fits the numbers better? Try to guess before running the test.
 
-Open the [manual workflow](../../.github/workflows/first-experiment.yml) through your own fork's Actions tab, following the [walkthrough](../../guides/WALKTHROUGH.md). Leave the distances field blank to use historical data. No downloads from external archives, paid data, extra packages or programming are necessary. The result includes the observations, fitted predictions, errors and integrity hashes. A result favoring either relationship is a valid computational outcome.
+The [data file](galileo.csv) holds the same numbers as the table. See the source notes below for where they came from.
 
-This is a reanalysis of a historical transcription, not a new physical replication. No conversion of the original time or distance units to SI is assumed.
+## 2. Let the computer compare the ideas
+
+The computer makes a set of predictions for each idea. It checks how far each prediction is from the recorded numbers. The smaller the error, the better the fit to these numbers.
+
+Follow the [first lesson](../../guides/WALKTHROUGH.md) to run the test. Leave the distances box empty to use Galileo's data. You do not need to write code, pay for data, or install any extra tools.
+
+The computer may finish its work even if the results go against your guess. That is fine. A good fit does not prove an idea is true in every case.
 
 ## 3. Optional: perform the experiment yourself
 
-You need a light rolling ball, a straight rigid board or track, a few books to make a shallow stable slope, a ruler or measuring tape, and a phone camera. Work on the floor or a low stable surface; keep people, pets and breakable objects clear, and use a soft stop at the end. Do not use stairs, balconies, glass balls or heavy objects.
+You need a light ball, a stiff board, a few books, a ruler or tape measure, and a phone camera.
 
-1. Fix the ramp at a shallow angle. Mark the release position and distance marks along the track. Put the ruler beside the path, parallel to it, and place the camera stationary so the markings and ball are clearly visible. 
-2. Start recording, then release the ball from rest without pushing. Repeat several times without changing the slope.
-3. Review one video using a player with reliable timestamps or frame stepping. Starting at release, record the distance from the starting mark at equally spaced times (for example 0.25, 0.50, 0.75, 1.00 seconds), before the ball reaches the stop. Measure the same point on the ball each time. If your player cannot resolve these intervals, use a slower slope or a suitable video tool; do not invent values. Use at least four measurements, all in centimetres.
-4. Before inspecting model results, choose and record which trial to analyze and why. Keep the other trials, including unsuccessful ones. In your fork's workflow, enter your measured distances separated by commas, and the actual time interval in seconds. Do not use the historical numbers as your measurements.
-5. Compare the two fits. If neither is convincing, inspect timing, camera perspective, ramp friction and release technique. Keep the result rather than editing measurements to fit expectations. Repeat the same procedure for other trials. Record the setup and uncertainty separately; the workflow only receives the distances and interval.
+Work on the floor or a low, firm surface. Keep people, pets and things that can break out of the way. Put a soft stop at the end of the ramp. Do not use stairs, balconies, glass balls or heavy objects.
 
-This household demonstration is a modern physical replication attempt, not a claim to recreate Galileo's exact apparatus. The program analyzes participant-supplied measurements but cannot authenticate their collection. Keep identifiable video and personal information off public GitHub.
+1. Use the books to raise one end of the board a little. Make sure it cannot slip. Mark where the ball will start. Put the ruler next to the ball's path.
+2. Set your phone where it can see the whole path and the ruler. Keep the camera still. Start filming and let the ball go without a push.
+3. Try a few more times. Keep the ramp the same. Save all your trials, even ones that did not go well.
+4. Pick a trial before looking at the test results. Write down why you picked it.
+5. Play back the video. Find the moment the ball starts. Measure how far it has gone at equal times after that moment, such as 0.25, 0.50, 0.75 and 1.00 seconds. Use the same point on the ball each time. Stop before the ball hits the soft stop.
+6. Write down at least four distances in centimetres. If you cannot see or measure the ball well enough, try a slower ramp or a video player with better time controls. Do not make up numbers.
+7. Go to your copy of Phone Science. Start the same test again. Enter your distances, with a comma between each number. Enter the time between readings in seconds.
+
+Which idea fits your own numbers better? If neither fits well, check how you measured time, placed the camera, and let the ball go. Keep the results. Do not change the numbers to fit your guess.
+
+This is your own version of the experiment. It is not an exact copy of Galileo's tools. The computer can study your numbers, but it cannot check how you took them. Keep notes on your setup. Do not post private videos or personal details on GitHub.
 
 ## Sources and historical boundaries
 
-- [Galileo's notes on motion — digital manuscript project](https://www.mpiwg-berlin.mpg.de/texts/Galileo.Nuncius.html), Max Planck Institute for the History of Science and partner institutions. Manuscript Gal. 72, f.107v is the historical reference.
-- [George Johnson, The Ten Most Beautiful Experiments](https://penguinrandomhousesecondaryeducation.com/book/?isbn=9780307268662), published excerpt, Galileo chapter: source for the numerical transcription and correction used in this exercise.
-- [Rice University, Galileo's Inclined Plane Experiment](https://galileo.library.rice.edu/lib/student_work/experiment95/inclined_plane.html), 1995: a physical replication of the rolling ball and water-clock procedure based on Galileo's 1638 account.
-- [Museo Galileo, inclined plane](https://catalogue.museogalileo.it/object/InclinedPlane.html): a later demonstration instrument, not Galileo's verified original apparatus.
+These notes give the details for anyone who wants to check our sources. You do not need to read them to try the lesson.
 
-Historical numbers are attributed to their sources; the repository does not redistribute manuscript images or modern copyrighted text. The code and workflow are new teaching materials. Hosted execution and a beginner's physical replication have not yet been independently verified by the project.
+The eight cumulative distances are attributed to manuscript Gal. 72, folio 107 verso (Biblioteca Nazionale Centrale, Florence), as interpreted by Stillman Drake and reproduced in George Johnson's *The Ten Most Beautiful Experiments* (2008). The final entry 2104 is the corrected value; 2123 is also reported as the earlier inscription. We use 2104. We have not independently transcribed the manuscript image or recovered every apparatus detail. The historical distance unit is the *punto* (plural *punti*); no conversion to modern units is assumed.
+
+The [analysis code](experiment.py) fits two zero-intercept, one-parameter models, distance = constant × time and distance = constant × time², to the same observations. It reports root-mean-square error on those data, not independent predictive performance. The constant-acceleration model assumes release from rest. Neither model is taken as universally true.
+
+- [Galileo's notes on motion — digital manuscript project](https://www.mpiwg-berlin.mpg.de/texts/Galileo.Nuncius.html), Max Planck Institute for the History of Science and partners.
+- [George Johnson, The Ten Most Beautiful Experiments](https://penguinrandomhousesecondaryeducation.com/book/?isbn=9780307268662), published excerpt, Galileo chapter: source for the numerical transcription and correction.
+- [Rice University, Galileo's Inclined Plane Experiment](https://galileo.library.rice.edu/lib/student_work/experiment95/inclined_plane.html), 1995: physical replication of the rolling ball and water-clock procedure.
+- [Museo Galileo, inclined plane](https://catalogue.museogalileo.it/object/InclinedPlane.html): a later teaching instrument, not Galileo's verified original apparatus.
+
+We attribute the historical numbers to their sources. We do not redistribute manuscript images or copyrighted modern text. We have not yet independently checked a successful hosted run or a beginner's home experiment.
