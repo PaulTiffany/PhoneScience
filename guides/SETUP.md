@@ -19,26 +19,55 @@ More help: [GitHub's account guide](https://docs.github.com/en/get-started/onboa
 
 ## 2. Keep your account safe (2FA)
 
-GitHub may ask you to prove who you are in a second way, not just with a password. This is called two-factor authentication, or 2FA. You may also see the term MFA.
+GitHub requires two-factor authentication (2FA) for people who contribute code. It helps protect your account by asking for a second sign-in check. You may also see the term MFA.
 
-We needed to turn on 2FA when we linked ChatGPT to GitHub on December 10, 2026. Other AI tools may ask you to do the same. Follow the steps shown on your own screen.
+If you already have 2FA set up on GitHub, skip to step 3.
 
-1. Open [GitHub security settings](https://github.com/settings/security).
-2. Find **Two-factor authentication** and turn it on.
-3. Choose a way to sign in. An authenticator app gives you a short code that changes often. Use a trusted app. GitHub may also offer text messages in your area.
-4. If you only have one phone, look for **setup key** instead of scanning the QR code. Enter the key in your authenticator app. Type the code it gives you into GitHub.
-5. Save your recovery codes in a safe place. You may need them if you lose your phone. Use a secure password manager or keep a private paper copy. Add a backup sign-in method if offered.
-6. Finish the setup.
+### A. Get an authenticator app
 
-**Keep all passwords, codes, recovery codes, setup keys and sign-in QR codes private.** Never send them to an AI, another person, or a public project. Type them only into the proper sign-in or authenticator screen.
+An authenticator app makes a six-digit code that changes about every 30 seconds.
 
-More help: [Set up 2FA](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication), [when it is required](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/about-mandatory-two-factor-authentication), and [recover a lost account](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/recovering-your-account-if-you-lose-your-2fa-credentials).
+You only need one app. If you do not already have one, use these links to install **Google Authenticator**, published by Google LLC:
+
+- **Android (Samsung, Pixel and others):** [Google Play — Install](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2).
+- **iPhone or iPad:** [Apple App Store — Get](https://apps.apple.com/us/app/google-authenticator/id388497605).
+
+You can also use [Microsoft Authenticator](https://www.microsoft.com/en-us/security/mobile-authenticator-app) or another trusted app that makes time-based codes. You do not need to buy an app.
+
+Open the app after installing it. Follow its welcome steps. Google Authenticator can be used without signing into a Google account.
+
+### B. Link the app to GitHub on the same phone
+
+1. In your browser, open [GitHub's password and authentication settings](https://github.com/settings/security). Sign in if asked.
+2. Find **Two-factor authentication**. Tap **Enable two-factor authentication**. If asked to choose a method, choose the authenticator app.
+3. GitHub shows a QR code. Since you are using the same phone, tap **setup key** below the QR code. Copy the key that GitHub gives you.
+
+![GitHub's QR code screen. The setup key link below the hidden QR code is outlined in orange.](https://docs.github.com/assets/cb-48626/images/help/2fa/ghes-3.8-and-higher-2fa-wizard-app-click-code.png)
+
+*Example screen from [GitHub Docs](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use your own setup key, not an example.*
+
+4. Switch to Google Authenticator. Tap **+**, then **Enter a setup key** (or the option to add a key by hand).
+5. For the account name, enter **GitHub** and your username. Paste the key you copied into the key field. Choose **Time based** if asked, then tap **Add**. If you use another app, its buttons may have different names.
+6. Find the new GitHub entry in the app. It will show a six-digit code.
+7. Switch back to your browser. Type that code into GitHub's **Verify the code from the app** box. If the code expires, use the new one from the app.
+
+### C. Save your backup codes
+
+1. When GitHub shows your recovery codes, download them.
+2. Keep a copy somewhere safe that you can reach even if you lose your phone. A secure password manager or a private paper copy works.
+3. Tap **I have saved my recovery codes** to finish. Add a backup sign-in method if offered.
+
+**Keep your password, setup key, QR code, six-digit codes and recovery codes private.** Never send them to an AI or post them online. Enter them only in your trusted authenticator or the official sign-in page.
+
+If a six-digit code does not work, check that you chose the GitHub entry, try a fresh code, and make sure your phone uses automatic date and time.
+
+More help: [GitHub's 2FA guide](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication), [Google Authenticator help](https://support.google.com/accounts/answer/1066447), and [recover a lost GitHub account](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/recovering-your-account-if-you-lose-your-2fa-credentials).
 
 ## 3. Choose whether to use AI
 
 You can [go right to the lesson](WALKTHROUGH.md) and use only your browser. If you want an AI to help, follow the steps for ChatGPT or Claude below.
 
-First, make your own copy of Phone Science by following [section 2A of the lesson](WALKTHROUGH.md#a-make-your-own-copy-once). Then come back here to link your copy to your AI. If you do not see the option to link it, you can still do the lesson.
+To link an AI, first [make your own copy of Phone Science](WALKTHROUGH.md#a-make-your-own-copy-once). Then return here. You can skip AI setup if the option is missing.
 
 ## 4. Link ChatGPT to GitHub (optional)
 
@@ -67,7 +96,7 @@ More help: [ChatGPT and GitHub](https://help.openai.com/en/articles/11145903-con
 
 Claude may be able to read files without being able to change them or run tests. Use the browser if it cannot do something. You do not need Claude Code for the first lesson.
 
-We have not yet tested these Claude steps ourselves. More help: [Claude and GitHub](https://support.claude.com/en/articles/10167454-use-the-github-integration) and [Claude connectors](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities).
+More help: [Claude and GitHub](https://support.claude.com/en/articles/10167454-use-the-github-integration) and [Claude connectors](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities).
 
 ## 6. Need help?
 
@@ -84,4 +113,4 @@ You can remove an AI's access without deleting your work. Check the AI's setting
 
 Anyone may see a public GitHub project. Keep private files, personal information and secret codes out of it. Ask the owner before giving AI access to someone else's private work. Check the AI's data settings before sharing private research.
 
-**You are ready when you can sign in and open your project.** You can use AI if you wish, but it is not required. [Try the first lesson](WALKTHROUGH.md).
+**You are ready when you can sign in and open your project.** [Try the first lesson](WALKTHROUGH.md).
