@@ -1,0 +1,42 @@
+# Reference implementations and source audit
+
+Retrieved through authenticated GitHub file access on 2026-12-10. The blob hashes below identify the inspected file contents; links point at the live branch and may change. No historical runner was dispatched or independently replayed in this audit.
+
+## Notebook Compiler — the original hosted CLI
+
+- [Hosted CLI Pipeline](https://github.com/PaulTiffany/notebook_compiler/blob/main/docs/HOSTED_CLI_PIPELINE.md), blob `da08d77b210f32e22d5c39cba65644a7981724d8`.
+- [Packet workflow](https://github.com/PaulTiffany/notebook_compiler/blob/main/.github/workflows/packets.yml), blob `988ca026f852bfe5f5760dce9223ad5746a4b7ea`.
+- [Onboarding](https://github.com/PaulTiffany/notebook_compiler/blob/main/ONBOARDING.md), blob `25dd34c4a300e50b1112a7b1e065cad7fcaff72a`.
+
+The workflow wraps `python scripts/compile_packets.py` and uploads `dist/bundle/`. Manual dispatch and packet-change triggers provide the mobile control surface. The onboarding guide explicitly accepts contributions at different readiness levels. Reuse this low-barrier pattern, not a mandatory form for every idea. The documentation describes deterministic certificates and the claim firewall; this audit did not independently inspect or rerun certificate generation.
+
+## Planck Operator Prism — externally hosted bulk data
+
+- [README](https://github.com/PaulTiffany/planck-operator-prism-contract/blob/main/README.md), blob `c2e88bd605d11024e88f0b8d3e7030bb1db5d4db`.
+- [Workflow](https://github.com/PaulTiffany/planck-operator-prism-contract/blob/main/.github/workflows/planck_operator_prism.yml), blob `520bda58a45afe45853ed3ce9569638655606edc`.
+
+The workflow downloads four Planck maps and a mask, optionally uses a cache, invokes the scientific contract and publishes small reports. The README reports about 7.45 GB of raw files. The workflow has a 360-minute timeout; this is not a universal recommended budget. The cache is explicitly not a publication archive. The inspected workflow does not itself establish whether the underlying download script verifies expected input digests. The earlier pointer `docs/ci_llm_compute_leverage.md` returned 404 and is not relied on.
+
+## ApparentOrigin — observation and counter-result
+
+- [README](https://github.com/PaulTiffany/ApparentOrigin/blob/main/README.md), blob `df55df5ab3e045aaafa7fec1e62d307380df318f`.
+- [Contribution rules](https://github.com/PaulTiffany/ApparentOrigin/blob/main/CONTRIBUTING.md), blob `5e72c66aba17b70e81241f6686ca16f690f24b09`.
+- [MoM manifest](https://github.com/PaulTiffany/ApparentOrigin/blob/main/provenance/mom_bh1.yaml), blob `03931d4c17784e4b84503777d5e4ce2acca735b8`.
+- [Phase 0 workflow](https://github.com/PaulTiffany/ApparentOrigin/blob/main/.github/workflows/mom-bh1.yml), blob `736f11aea8c28e057fef15986d65fa4b88c73056`.
+- [Phase 1A workflow](https://github.com/PaulTiffany/ApparentOrigin/blob/main/.github/workflows/phase1-mass.yml), blob `3bd5dbc34db62799f969a8de78de19a532f25884`.
+- [Phase 1A preregistration](https://github.com/PaulTiffany/ApparentOrigin/blob/main/docs/phase1-preregistration.md), blob `66939376e2267c3fb4edd4182a751724eeae6c37`.
+- [Acquisition code](https://github.com/PaulTiffany/ApparentOrigin/blob/main/src/acquire_exact.py), blob `07e6f5bb4a11643ba22ed3c716e0f3881a77d42f`.
+
+The README records Phase 0 model distinguishability collapsing under spectral thinning (Delta BIC 32.48 at R=1000 to -13.20 at R=100). Phase 1A reports a mass-coordinate change of +0.033 dex, below the declared +0.20 dex increase criterion, and retains the counter-result. The structured fit is a reference reconstruction, not ground truth. These are repository-reported outcomes, not independently replayed results.
+
+The workflows use read-only repository permissions, a 30-minute timeout, conditional summaries, and 30-day artifacts. The manifest declares 128 MiB/file and 256 MiB total acquisition bounds (implemented with binary MB conversion), source matching and scientific parameters. Source-level findings:
+
+1. **Exact replay gap:** `acquire_exact.py` may use a current reduction when the historical v3 product is unavailable. It records the selected digest and labels the fallback. The workflows call this same acquisition path for Phase 1A, while the preregistration specifies the frozen v3 product. No expected digest check is evident in the inspected acquisition path; exact replay needs a strict mode. This does not establish that a historical Phase 1A run used a fallback.
+2. **Environment gap:** [requirements.txt](https://github.com/PaulTiffany/ApparentOrigin/blob/main/requirements.txt) (blob `e8cbfca521f49ea74323c86a70990f98a30d55d4`) specifies lower bounds, not exact versions. Pip freeze records what happened but does not lock a future environment.
+3. **Budget and diagnostic gap:** the shown acquisition loop enforces a total on the Zenodo candidate stage, while subsequent DJA fetches have per-file limits. It does not demonstrate a global transfer ceiling. The final acquisition receipt is written after successful selection; failure can occur before that write. Preserve partial receipts and enforce end-to-end bounds in future implementations.
+4. **Durability gap:** the README retains important result tables; raw CI receipts expire after the configured 30 days unless independently preserved. Do not assume the full original evidence bundle remains available.
+5. **Submodule distinction:** `.gitmodules` returned 404 on both ApparentOrigin and Planck Operator Prism at their default branches. This supports the archive-fetch pattern for these inspected implementations; it does not rule out submodules in other projects or historical branches.
+
+## Disposition
+
+These are documented reference implementations and improvement opportunities, not blanket certifications. Preserve the working architecture; tighten the claim firewall, exact replay, resource boundaries and persistent evidence as needed. No private collaboration content is needed to reproduce this methodology.
