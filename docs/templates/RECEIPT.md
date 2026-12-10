@@ -1,24 +1,37 @@
-# Run receipt: [experiment ID / run ID]
+# My test record
 
-- Contract revision / resolved code commit:
-- Workflow URL, time, environment and effective command:
-- Input identities, actual digests, expected-digest checks and any substitutions:
-- Resources used / declared limits:
-- Stage status: acquisition | execution | validation (pass/fail/not reached for each):
-- Measured results (units), controls and uncertainty:
-- Evidence paths and hashes / durable archive location:
-- Replay class: exact-input | tolerance-based | exploratory substitution | unavailable
-- Limitations and missing evidence:
+- Test name and date:
+- Link to the run:
+- Which saved plan and code did I use?
+- Which data did I use?
+- What did the computer finish? What failed or did not run?
+- What did I measure? Include units and links to the evidence.
+- What checks did I make?
+- Where did I save the result files?
 
-## Scientific disposition — separate from runner status
+## What did I learn?
 
-[exploratory finding | supports stated test | counter-result | inconclusive | invalid/not executed]
+Choose one: exploring / supports my planned prediction / goes against it / not enough evidence / test did not run correctly.
 
-- What the evidence establishes:
-- What it does not establish:
-- Researcher review / date:
-- Next consequential inquiry or decision to stop:
+- What do these results tell me?
+- What do they not tell me?
+- Who reviewed them, and when?
+- What might I test next? Or is it time to stop?
 
-## If retrying
+A green check means the computer finished its checks. It does not mean your idea was right. Keep results that go against your guess, too.
 
-Observed failed stage and diagnostic; proposed correction; why it addresses the diagnostic; whether scientific design or input identity changes; remaining budget. Link the replacement run without erasing this one.
+## If I try again
+
+What went wrong? What will I change, and why? Will the new test use different data or a different plan? How much of my budget is left? Link the new run. Keep this record.
+
+## Details for the computer (add when needed)
+
+- Plan revision and code commit; run URL, date, environment and command:
+- Input IDs, actual and expected hashes, checks and substitutions:
+- Resources used and limits:
+- Input, analysis and validation status (pass, fail, not reached):
+- Measurements, units, controls, uncertainty and missing evidence:
+- Evidence file paths, hashes and lasting archive:
+- Replay class (exact input, within tolerance, changed input for exploration, or unavailable):
+
+See the [full research method](https://github.com/PaulTiffany/PhoneScience/blob/main/docs/PHONE_SCIENCE.md) for details.

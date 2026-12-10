@@ -59,6 +59,21 @@ Write down:
 
 If the test failed to run or the evidence is too weak to answer the question, say so. Keep results that go against your guess. Save useful evidence before temporary files expire. Keep small files others need to check your work, as long as you have the right to share them.
 
+### Save the evidence files
+
+A link to a run is useful, but GitHub may delete its result files after a few days. Save the small files that support your findings.
+
+1. Open the finished run. Under **Artifacts**, tap the name of the evidence file. For the Galileo lesson, it is **first-experiment-evidence**.
+2. Open the downloaded ZIP file in your phone's Files app. Extract its contents. Check for summary.md, receipt.json and SHA256SUMS. A completed Galileo test also has results.json.
+3. Check that the files are safe to share. Do not upload secrets, private data or files you do not have the right to share.
+4. Open your own GitHub project. Tap **Code**, then **results**. Make a folder for this run: tap **Add file**, then **Create new file**. Give it a name like `run-12345/README.md`, using the number in your run link. Put the run link in that file and save it.
+5. Open the new folder. Tap **Add file**, then **Upload files**. Pick the evidence files from your phone. If the buttons are hidden, try Desktop site in your browser. Do not replace files from an old run.
+6. Tap **Commit changes**. Open the saved files in GitHub. Put the link to the folder and the original run in your test record.
+
+If you cannot upload from your phone, keep the original ZIP file in a safe place. An AI with the right access may help save it. Tell it not to change the files. If you only copy some text, say that you saved a copy of the text, not the original evidence files.
+
+The SHA256SUMS file lists codes that can help check if the saved files match the originals. Ask an AI or teammate to check the codes. A matching code does not prove the science is right.
+
 ## 5. Decide what to do next
 
 Do you need another test? If so, write down why. If you change the test plan, save a new version. If you change a planned prediction test, approve the new plan before running it. Keep the old results.

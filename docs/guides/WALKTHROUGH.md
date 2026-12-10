@@ -96,17 +96,17 @@ Can't find the button? Check that you are in your own copy and that Actions is e
 1. Open your finished run. Find its summary.
 2. Look at the table. It shows the recorded distances and two guesses for how the ball moves: steady speed and constant acceleration (speed that grows at a steady rate).
 3. Find the error for each guess. A smaller error means the guess is closer to the recorded numbers.
-4. Which guess fits better? How do you know? Save the link to your run and write down your answer.
+4. Which guess fits better, or are they tied? How do you know? Save the link to your run and write down your answer.
 
-If the run fails, read the message for the step that failed. An AI can help explain it. Do not claim you got a result if the test did not finish.
+If the run fails, read the message for the step that failed. Look for a file named receipt.json in the evidence. It tells you which steps passed, failed or did not run. An AI can help explain it. Do not claim you got a science result if the test did not finish.
 
-You can also download **first-experiment-evidence** under Artifacts. An artifact is a file made by the test. This one is a small ZIP file. Open it in your phone's Files app to see the summary and data. It also holds codes called checksums, which help check that the files did not change. GitHub keeps this file for 14 days. Save a copy if you need it later.
+You can also download **first-experiment-evidence** under Artifacts. An artifact is a file made by the test. This one is a small ZIP file. Open it in your phone's Files app to see the summary and data. It also holds codes called checksums, which help check that the files did not change. GitHub keeps this file for 14 days. [Save your evidence](RESEARCHER.md#save-the-evidence-files) before it expires if you want others to check your work later.
 
 More help: [Download a result file](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/download-workflow-artifacts).
 
 ### D. Try your own measurements (optional)
 
-[Roll a ball down a ramp at home](../examples/first-experiment/README.md#3-optional-perform-the-experiment-yourself). Enter your own measured distances in the workflow, along with the time between each reading. Run it again. Leave the distances box empty only if you want to use Galileo's data.
+[Roll a ball down a ramp at home](../examples/first-experiment/README.md#3-optional-perform-the-experiment-yourself). Enter your own measured distances in the workflow, along with the time between each reading (0.001 to 10 seconds). Run it again. Leave the distances box empty only if you want to use Galileo's data.
 
 Studying old numbers is not the same as doing the physical test yourself. Both can teach you something.
 

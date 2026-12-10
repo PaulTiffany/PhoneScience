@@ -48,7 +48,7 @@ Work on the floor or a low, firm surface. Keep people, pets and things that can 
 4. Pick a trial before looking at the test results. Write down why you picked it.
 5. Play back the video. Find the moment the ball starts. Measure how far it has gone at equal times after that moment, such as 0.25, 0.50, 0.75 and 1.00 seconds. Use the same point on the ball each time. Stop before the ball hits the soft stop.
 6. Write down at least four distances in centimetres. If you cannot see or measure the ball well enough, try a slower ramp or a video player with better time controls. Do not make up numbers.
-7. Go to your copy of Phone Science. Start the same test again. Enter your distances, with a comma between each number. Enter the time between readings in seconds.
+7. Go to your copy of Phone Science. Start the same test again. Enter your distances, with a comma between each number. Enter the time between readings in seconds (from 0.001 to 10).
 
 Which idea fits your own numbers better? If neither fits well, check how you measured time, placed the camera, and let the ball go. Keep the results. Do not change the numbers to fit your guess.
 
@@ -67,4 +67,4 @@ The [analysis code](experiment.py) fits two zero-intercept, one-parameter models
 - [Rice University, Galileo's Inclined Plane Experiment](https://galileo.library.rice.edu/lib/student_work/experiment95/inclined_plane.html), 1995: physical replication of the rolling ball and water-clock procedure.
 - [Museo Galileo, inclined plane](https://catalogue.museogalileo.it/object/InclinedPlane.html): a later teaching instrument, not Galileo's verified original apparatus.
 
-We attribute the historical numbers to their sources. We do not redistribute manuscript images or copyrighted modern text. We have not yet independently checked a successful hosted run or a beginner's home experiment.
+We attribute the historical numbers to their sources. We do not redistribute manuscript images or copyrighted modern text. The [software checks](test_experiment.py) cover the historical result, steady speed, acceleration, ties, bad inputs and changes to the historical data file. The checks also compare file hashes. We have not yet independently checked a successful hosted run or a beginner's home experiment.
