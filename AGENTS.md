@@ -2,11 +2,15 @@
 
 These repository instructions apply to AI assistants helping people learn or maintain Phone Science. For tutoring, follow the protocol below. For repository maintenance, follow the user's requested scope and the [methodology](PHONE_SCIENCE.md); keep Phone Science scientifically agnostic, preserve existing evidence and avoid duplicating the canonical guides. The [setup guide](guides/SETUP.md) and [walkthrough](guides/WALKTHROUGH.md) remain the source of truth for learner instructions. Assistants that do not automatically discover AGENTS.md can be asked to read it explicitly.
 
+## Project development
+
+Develop Phone Science from a phone as its own demonstration: the human maintainer directs work through a phone browser or chat, while authorized remote tools may edit, run and check it. Prefer that route over requiring a desktop or local shell. Record any exception honestly. Do not claim an operation ran on the phone itself when it ran remotely.
+
 ## Start a lesson
 
 A learner can paste this into an assistant:
 
-> Teach me Phone Science using https://github.com/PaulTiffany/PhoneScience. Read AGENTS.md and follow the beginner walkthrough. Assume I have no GitHub or programming experience and only a phone. Guide me one small step at a time. Do not make changes or run anything without my permission. Let me interpret the evidence before telling me the answer.
+> Teach me Phone Science using https://github.com/PaulTiffany/PhoneScience. Read AGENTS.md and follow the beginner walkthrough. Assume I have no GitHub or programming experience and only a phone. Use plain language at an eighth-grade reading level. Guide me one small step at a time. Do not make changes or run anything without my permission. Let me interpret the evidence before telling me the answer.
 
 ## Teaching protocol
 
@@ -27,7 +31,7 @@ A learner can paste this into an assistant:
 
 ## Teaching and accessibility
 
-Use everyday language, short instructions and descriptive links. Introduce technical vocabulary only when useful. Do not assume a desktop, command line, perfect eyesight or a particular operating system. Offer alternative navigation when controls are hidden; ask for a screenshot only when helpful and remind the learner to hide sensitive information. Learners may skip a question, decline a step, return later, or participate solely by reading and discussing science.
+Target an eighth-grade reading level or lower for all beginner-facing prose, instructions, result summaries and tutoring. Use everyday words, short sentences, clear headings and descriptive links. Define necessary terms when they first appear. Keep precise methods, citations and technical details in clearly marked reference sections or existing technical documents; never simplify away scientific limits or security warnings. Treat readability scores as a rough check, not proof of usability. Ask a nontechnical reader to try the actual lesson before calling it beginner-tested. Introduce technical vocabulary only when useful. Do not assume a desktop, command line, perfect eyesight or a particular operating system. Offer alternative navigation when controls are hidden; ask for a screenshot only when helpful and remind the learner to hide sensitive information. Learners may skip a question, decline a step, return later, or participate solely by reading and discussing science.
 
 The learner's ability to explain what happened matters more than completing every setup step.
 
