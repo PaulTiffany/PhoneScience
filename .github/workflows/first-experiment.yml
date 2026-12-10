@@ -30,7 +30,7 @@ jobs:
         env:
           HOME_DISTANCES: ${{ inputs.distances }}
           HOME_INTERVAL: ${{ inputs.interval }}
-        run: python3 examples/first-experiment/experiment.py
+        run: python3 docs/examples/first-experiment/experiment.py
       - name: Upload evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2

@@ -74,12 +74,12 @@ To link an AI, first [make your own copy of Phone Science](WALKTHROUGH.md#a-make
 1. Open ChatGPT and go to **Settings**.
 2. Find **Plugins** (sometimes called Apps or Connectors). Choose GitHub and tap Connect.
 3. GitHub will ask you to sign in and allow access. Check that you are using the right account. Complete any 2FA steps yourself.
-4. Choose your own PhoneScience project. Give access only to the projects you want the AI to use.
+4. Choose your own research project. Give access only to the projects you want the AI to use.
 5. Return to ChatGPT.
 
-Try this message. Put your own GitHub name in place of USERNAME:
+Try this message. Replace USERNAME with your GitHub name and PROJECT-NAME with the name you chose:
 
-> Read README.md in my GitHub project USERNAME/PhoneScience. Tell me the title and give me a link. Do not change anything.
+> Read README.md in my GitHub project USERNAME/PROJECT-NAME. Tell me the title and give me a link. Do not change anything.
 
 Open the link to check the answer. If the AI cannot read the file, see section 6.
 
@@ -92,7 +92,7 @@ More help: [ChatGPT and GitHub](https://help.openai.com/en/articles/11145903-con
 1. Open a Claude chat.
 2. Look for **Add from GitHub** in the + menu, or look for GitHub in the connector settings.
 3. Follow the GitHub sign-in steps. Choose only the projects you want Claude to read.
-4. Add the link to your own PhoneScience project. Ask Claude to read README.md and explain it.
+4. Add the link to your own research project. Ask Claude to read README.md and explain it.
 
 Claude may be able to read files without being able to change them or run tests. Use the browser if it cannot do something. You do not need Claude Code for the first lesson.
 

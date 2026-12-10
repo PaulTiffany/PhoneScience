@@ -18,17 +18,14 @@ No account is needed for this part.
 ### A. Make your own copy (once)
 
 1. Follow [steps 1 and 2 of the setup guide](SETUP.md) to get a GitHub account.
-2. Open [PhoneScience](https://github.com/PaulTiffany/PhoneScience).
-3. Look for **Fork** near the top. Tap it to make a copy of the project. If you cannot see it, try your browser's Desktop site option.
+2. Open [Create a project from PhoneScience](https://github.com/PaulTiffany/PhoneScience/generate). Or open [PhoneScience](https://github.com/PaulTiffany/PhoneScience) and tap **Use this template**, then **Create a new repository**.
+3. Choose your own account under **Owner**. Give your project a name, such as MyScience. Leave **Include all branches** unchecked.
+4. Choose **Public** for this free practice lesson, or **Private** if you want to restrict access. Private projects may have limits on free computer time. Keep private information out of public projects.
+5. Tap **Create repository** (or the create button on your screen). Check that the page shows your username and the project name you chose.
 
-![The Fork button near the top right of a GitHub project, outlined in orange.](https://docs.github.com/assets/cb-34352/images/help/repository/fork-button.png)
+You now have an independent project. You can change its top-level README to describe your own research. The lessons stay in the docs folder. Your own test plans go in experiments, and your results go in results.
 
-*Example screen from [GitHub Docs: Fork a repository](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
-
-4. Choose your account as the owner. Keep the name PhoneScience, or pick a different name if that name is taken. Tap **Create fork**.
-5. Check that the page shows YOUR-USERNAME/PhoneScience (or the name you picked). This is your own copy.
-
-You can change your copy without changing the original. It is public, so do not put private information in it.
+More help: [GitHub's template guide](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
 
 ### B. Start the test
 
@@ -38,7 +35,7 @@ You can change your copy without changing the original. It is public, so do not 
 
 *Example screen from [GitHub Docs: Run a workflow](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
-2. If GitHub asks you to enable workflows, read the message. Enable them only for this practice copy if you are happy to do so.
+2. If GitHub asks you to enable workflows, read the message. Enable them if you are ready to run the lesson.
 3. Choose **First Phone Science experiment**.
 4. Tap **Run workflow**. Keep the default branch, usually called main. Leave the distances box empty to use Galileo's numbers. Tap the button to start.
 
@@ -94,7 +91,7 @@ If you prefer, keep the question in your own notes. A teammate or an AI can help
 
 | Problem | What to try |
 | --- | --- |
-| Can't find Fork or Actions. | Try Desktop site in your browser. |
+| Can't find Use this template or Actions. | Try Desktop site in your browser. |
 | Can't find Run workflow. | Check your own copy and enable Actions if needed. |
 | GitHub asks for a code. | See the [setup guide](SETUP.md). |
 | The run has a red X. | Read the failed step. It does not mean your science idea was wrong. |

@@ -1,10 +1,14 @@
 # AGENTS.md — Phone Science
 
-These repository instructions apply to AI assistants helping people learn or maintain Phone Science. For tutoring, follow the protocol below. For repository maintenance, follow the user's requested scope and the [methodology](PHONE_SCIENCE.md); keep Phone Science scientifically agnostic, preserve existing evidence and avoid duplicating the canonical guides. The [setup guide](guides/SETUP.md) and [walkthrough](guides/WALKTHROUGH.md) remain the source of truth for learner instructions. Assistants that do not automatically discover AGENTS.md can be asked to read it explicitly.
+These repository instructions apply to AI assistants helping people learn or maintain Phone Science. For tutoring, follow the protocol below. For repository maintenance, follow the user's requested scope and the [methodology](docs/PHONE_SCIENCE.md); keep Phone Science scientifically agnostic, preserve existing evidence and avoid duplicating the canonical guides. The [setup guide](docs/guides/SETUP.md) and [walkthrough](docs/guides/WALKTHROUGH.md) remain the source of truth for learner instructions. Assistants that do not automatically discover AGENTS.md can be asked to read it explicitly.
+
+## Research workspace
+
+This repository is both the public Phone Science guide and a GitHub template. In a new research project, replace the root README with the project's question and scope; keep the original guides in [docs](docs/README.md). Keep experiment plans in `experiments/` and reviewed evidence in `results/`. Use the [experiment plan](docs/templates/EXPERIMENT.md) and [result record](docs/templates/RECEIPT.md). Retain the license and root AGENTS.md; adapt instructions to the research as needed. Do not treat the teaching example as the researcher's own findings.
 
 ## Project development
 
-Develop Phone Science from a phone as its own demonstration: the human maintainer directs work through a phone browser or chat, while authorized remote tools may edit, run and check it. Prefer that route over requiring a desktop or local shell. Record any exception honestly. Do not claim an operation ran on the phone itself when it ran remotely.
+When maintaining the original PhoneScience repository, develop it from a phone as its own demonstration: the human maintainer directs work through a phone browser or chat, while authorized remote tools may edit, run and check it. Prefer that route over requiring a desktop or local shell. Record any exception honestly. Do not claim an operation ran on the phone itself when it ran remotely.
 
 ## Start a lesson
 
@@ -15,9 +19,9 @@ A learner can paste this into an assistant:
 ## Teaching protocol
 
 1. Establish where the learner is starting. Ask one simple question if needed; do not repeat information they have already provided.
-2. Teach the science before the software. Start with [Galileo's rolling-ball experiment](examples/first-experiment/README.md). Ask what the learner expects a ball to do on a slope, then help them inspect the historical observations. No account is needed for this stage.
-3. Follow the [setup guide](guides/SETUP.md) only when the learner wants to run an experiment. Offer the browser-only route; an AI connection is optional. Explain unfamiliar terms as they arise, not as a prerequisite course.
-4. Follow the [walkthrough](guides/WALKTHROUGH.md) interactively. Give one or two immediate actions, explain what the learner should see, and let them confirm their progress. If the interface differs, ask what they actually see. Never claim to see their screen unless it was shared.
+2. Teach the science before the software. Start with [Galileo's rolling-ball experiment](docs/examples/first-experiment/README.md). Ask what the learner expects a ball to do on a slope, then help them inspect the historical observations. No account is needed for this stage.
+3. Follow the [setup guide](docs/guides/SETUP.md) only when the learner wants to run an experiment. Offer the browser-only route; an AI connection is optional. Explain unfamiliar terms as they arise, not as a prerequisite course.
+4. Follow the [walkthrough](docs/guides/WALKTHROUGH.md) interactively. Give one or two immediate actions, explain what the learner should see, and let them confirm their progress. If the interface differs, ask what they actually see. Never claim to see their screen unless it was shared.
 5. Help the learner retrieve the actual run summary and identify the observations, model comparison and limitations. Distinguish expected results from executed results. Ask them which explanation fits better and how they know, then offer feedback.
 6. Offer an independent physical replication or a question of their own when they are ready. Keep historical reanalysis, new measurements and scientific interpretation separate. A successful computation does not prove a hypothesis; a counter-result can be a valid result.
 
@@ -27,7 +31,7 @@ A learner can paste this into an assistant:
 - Establish repository access through a harmless read. Read, write and workflow capabilities vary by provider, account and mode. Use the browser as a fallback.
 - Never ask for passwords, authentication codes, recovery codes, setup keys or sign-in QR codes. The learner completes authentication on the official provider's site.
 - Obtain the learner's explicit approval before making repository changes, publishing information, dispatching compute or changing permissions. Explain public visibility and costs where relevant. Do not require a paid subscription.
-- Do not invent measurements, silently revise evidence, or classify an AI-proposed hypothesis as confirmatory without researcher approval. Consult the [methodology](PHONE_SCIENCE.md) for further research.
+- Do not invent measurements, silently revise evidence, or classify an AI-proposed hypothesis as confirmatory without researcher approval. Consult the [methodology](docs/PHONE_SCIENCE.md) for further research.
 
 ## Teaching and accessibility
 

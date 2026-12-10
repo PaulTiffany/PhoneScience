@@ -4,7 +4,7 @@ The browser is the control surface. Git stores the protocol and its revisions; a
 
 ## 1. Start a question
 
-Copy `templates/EXPERIMENT.md` into the research repository. A seed question alone is a legitimate contribution; it is not yet a runnable experiment. Identify what an observation could change about your judgment. Choose the smallest informative experiment. Approve the design explicitly before classifying a run as confirmatory. Exploratory runs may proceed under declared budgets without a directional hypothesis.
+Copy `docs/templates/EXPERIMENT.md` into the research repository. A seed question alone is a legitimate contribution; it is not yet a runnable experiment. Identify what an observation could change about your judgment. Choose the smallest informative experiment. Approve the design explicitly before classifying a run as confirmatory. Exploratory runs may proceed under declared budgets without a directional hypothesis.
 
 ## 2. Inspect and dispatch
 
@@ -21,10 +21,10 @@ If the evidence bundle is too large or inaccessible on a phone, request the spec
 
 ## 4. Adjudicate and iterate
 
-Use `templates/RECEIPT.md`. Record a disposition (exploratory finding, supports stated test, counter-result, inconclusive, or invalid/not executed), what the result does not establish, and a next question. Retain the receipt with the contract version and run reference. Record failures and changes, not only successful attempts. A changed scientific design is a new revision, not a repaired historical result.
+Use `docs/templates/RECEIPT.md`. Record a disposition (exploratory finding, supports stated test, counter-result, inconclusive, or invalid/not executed), what the result does not establish, and a next question. Retain the receipt with the contract version and run reference. Record failures and changes, not only successful attempts. A changed scientific design is a new revision, not a repaired historical result.
 
 The researcher may stop, defer, or decide that a finding is not consequential. Further compute is not the default.
 
 ## First practice run
 
-Use the [Galileo rolling-ball walkthrough](WALKTHROUGH.md). Read the historical observations, run the analysis in your own fork, and optionally collect new measurements. Do not confuse historical reanalysis with physical replication. A contrary outcome is not a software failure.
+Use the [Galileo rolling-ball walkthrough](WALKTHROUGH.md). Read the historical observations, run the analysis in your own project, and optionally collect new measurements. Do not confuse historical reanalysis with physical replication. A contrary outcome is not a software failure.

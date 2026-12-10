@@ -9,8 +9,9 @@ Start with a question. Let a remote computer help with the math. Look at the res
 | I want to… | Start here |
 | --- | --- |
 | Try a lesson without an account | [Read Galileo's results](guides/WALKTHROUGH.md#1-read-a-real-result-no-account-required) |
-| Learn with help from an AI | [Copy a message for your AI](AGENTS.md#start-a-lesson) |
+| Learn with help from an AI | [Copy a message for your AI](../AGENTS.md#start-a-lesson) |
 | Set up my phone | [Setup guide](guides/SETUP.md) |
+| Start my own research project | [Create a project from the template](guides/WALKTHROUGH.md#a-make-your-own-copy-once) |
 | Run my first test | [Run the experiment](guides/WALKTHROUGH.md#2-run-the-practice-experiment) |
 | Share a science question | [Share an idea](guides/WALKTHROUGH.md#3-contribute-an-idea) |
 | Set up tools for a research team | [Maintainer guide](guides/MAINTAINER.md) |
