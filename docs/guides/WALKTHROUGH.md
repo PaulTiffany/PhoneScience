@@ -50,14 +50,14 @@ The README is the front page of your project. Change it to tell people what you 
 
 ## My question
 
-Do plants grow better in daylight
-or under a lamp?
+Do plants grow better
+by a lamp or a window?
 
 ## My work
 
-- [Tests](experiments/README.md)
-- [Results](results/README.md)
-- [Guides](docs/README.md)
+- [Tests](experiments/)
+- [Results](results/)
+- [Guides](docs/)
 ```
 
 5. Tap **Preview** to check the page. Go back to **Edit** if you want to change it.
