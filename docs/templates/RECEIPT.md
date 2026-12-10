@@ -3,10 +3,12 @@
 - Test name and date:
 - Link to the run:
 - Which saved plan and code did I use?
-- Which data did I use?
+- Which data did I use? Where can someone find the same version?
 - What did the computer finish? What failed or did not run?
 - What did I measure? Include units and links to the evidence.
-- What checks did I make?
+- What checks did I make? What do they show?
+- What changed from the plan? What might make my results less certain?
+- Did AI help? How did I check its work?
 - Where did I save the result files?
 
 ## What did I learn?
@@ -27,7 +29,7 @@ What went wrong? What will I change, and why? Will the new test use different da
 ## Details for the computer (add when needed)
 
 - Plan revision and code commit; run URL, date, environment and command:
-- Input IDs, actual and expected hashes, checks and substitutions:
+- Original source citations, expected and actual submodule revisions, consumed paths, file hashes, checks and substitutions:
 - Resources used and limits:
 - Input, analysis and validation status (pass, fail, not reached):
 - Measurements, units, controls, uncertainty and missing evidence:

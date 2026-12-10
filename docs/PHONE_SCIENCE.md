@@ -1,6 +1,6 @@
 # Phone Science
 
-**Methodology v0.2 — draft for researcher approval, 2026-12-10**  
+**Methodology v0.3 — draft for researcher approval, 2026-12-10**  
 **Research lineage:** Paul Tiffany, May–August 2026 and onward.
 
 **Implementation status:** On December 10, 2026, all six Galileo regression tests passed in an isolated Python environment using byte-for-byte copies from commit [22d4f69](https://github.com/PaulTiffany/PhoneScience/commit/22d4f690ecabad8b18247b2c2940bae9a856f83a) (Git blob hashes checked before execution). The tests cover the historical data, steady speed, acceleration, ties, eight invalid inputs and an altered historical data file. The workflow's fallback shell step was separately executed from the hash-checked YAML with simulated step outcomes: failure receipt, removal of stale results, evidence hashes and preservation of an existing receipt all passed. These are software checks, not GitHub-hosted runs. A fresh template-based project on a phone, hosted execution, independent AI tutoring and beginner trials remain open. Approval of the written method is separate from evidence of usability.
@@ -11,7 +11,7 @@ Phone Science is a method for conducting reproducible computational research fro
 
 The method separates research judgment from computational execution. The researcher need not maintain a workstation, download a complete archive, or keep a session alive while an experiment runs. The scientific record must nevertheless be inspectable and replayable independently of the conversation that produced it.
 
-**Vendored fixtures in; certified bytes out.** Where the data cannot reasonably be vendored, fetch the bounded, identified inputs from their authoritative host at execution time.
+**Keep data at its source when practical; bring the computation to the data.** Store small original or lawfully redistributable fixtures when useful. Otherwise reference pinned upstream repositories or fetch bounded, identified inputs from their archives at execution time. Preserve compact evidence, not unnecessary copies of public archives.
 
 > The stub is the contract; the workflow is the bridge; the certificate is the authority concerning what was mechanically verified — not a substitute for scientific judgment.
 
@@ -50,7 +50,9 @@ Before execution, version a compact contract that specifies:
 - Controls, measurement definitions, expected evidence products, and computational budget.
 - For confirmatory work only: researcher-approved hypothesis, motivation, measurement, falsifier, decision thresholds and design, recorded before the confirmatory run.
 
-AI-generated predictions, thresholds and proposed analyses remain exploratory until explicitly approved by the human researcher. A frozen commit, hash or successful run is not by itself preregistration. Do not retrospectively promote exploratory outcomes to confirmatory evidence.
+AI-generated predictions, thresholds and proposed analyses remain exploratory until explicitly approved by the human researcher. A frozen commit, hash or successful run is not by itself preregistration. Record prior access to relevant data and results, the approved plan version, approval time, and any registration identifier. A plan committed before a hosted run does not establish that no earlier analysis occurred. For a confirmatory claim, distinguish prior exploration from the observations or tests reserved for confirmation; use a suitable independent, time-stamped registration when required or warranted. Do not retrospectively promote exploratory outcomes to confirmatory evidence.
+
+Justify the design for the intended claim: relevant alternatives and baselines, measurement reliability, sampling or number of trials, controls, and sources of bias or uncertainty. Choose statistical tools appropriate to the question; randomization, blinding, power calculations, covariance, sensitivity checks, held-out observations and multiple-comparison adjustments apply where relevant, not universally. Report important deviations and why they occurred. A reproducible calculation can still support an invalid inference.
 
 ## 4. Data locality and provenance
 
@@ -59,13 +61,14 @@ Choose the lightest reproducible means of obtaining an input:
 | Input | Method |
 |---|---|
 | Small, redistributable fixture | Vendor in the repository, with provenance and license. |
-| Independently versioned, reasonably sized dataset repository | Pin a Git submodule to a specific commit. |
+| Independently versioned, reasonably sized dataset repository | Pin a Git submodule to a specific commit; verify the checked-out revision and consumed data files. |
+| External downloadable file | Record the source/version and expected SHA-256 in a small input index; download and verify before analysis. |
 | Large scientific archive | Fetch only specified files, cutouts or subsets on an ephemeral runner. |
 | Mutable catalog or query service | Record exact query, release/version, retrieval time, returned identifiers and content digests. Retain the selected input when legally and practically possible. |
 
-A Git submodule pins a Git tree, not necessarily the external data it references. LFS objects and upstream downloads need their own integrity and availability checks. A URL alone is not a dataset pin. Distinguish an upstream published checksum from a digest computed after acquisition; the latter identifies bytes but does not authenticate their origin.
+A Git submodule pins a Git tree, not necessarily the external data it references. Record the upstream URL, commit, relative file paths and actual input digests in the run receipt; compare against the expected identity before analysis. A source-code hash alone does not identify the data used. On a cache hit, check the same identity and integrity conditions as on a fresh download. LFS objects and upstream downloads need their own integrity and availability checks. A URL alone is not a dataset pin. Distinguish an upstream published checksum from a digest computed after acquisition; the latter identifies bytes but does not authenticate their origin.
 
-Do not duplicate a large public archive merely to make the research repository self-contained. Do not silently replace unavailable inputs or commit large blobs unnecessarily. Respect access, licensing and redistribution restrictions. If exact historical data cannot be retrieved, record the resulting limit on replayability.
+Do not duplicate a large public archive merely to make the research repository self-contained. Do not silently replace unavailable inputs or commit large blobs unnecessarily. Respect access, licensing and redistribution restrictions. If exact historical data cannot be retrieved, record the resulting limit on replayability. Cite the original data producer and version-specific DOI, archive identifier or equivalent stable reference when available; a distributor's Git commit identifies the copy, not necessarily the original scientific release. Preserve units, calibration, relevant selection metadata and licenses. Reuse upstream FAIR metadata rather than duplicating the archive. For original data or derived artifacts supporting new claims, provide suitable metadata, access conditions and durable, citable versions; use field-appropriate formats and repositories where necessary.
 
 ## 5. Hosted execution
 
@@ -98,13 +101,13 @@ Include notebooks, certificates, independent check outputs or other domain-speci
 
 Hosted artifacts may expire. Retain the compact evidence supporting durable claims in a versioned repository, archival release or appropriate durable research archive, subject to data rights. Record where it lives. Transient bulk downloads need not be retained if their provenance and retrievability suffice; otherwise qualify the reproducibility claim.
 
-A receipt certifies only the checks actually performed. A checksum verifies integrity, not scientific validity. A formal proof certifies its stated proposition under its assumptions, not its correspondence to a physical system. Scientific interpretation, measurement validity, external correspondence and claim adjudication remain separate.
+A receipt certifies only the checks actually performed. List their scope and distinguish successful execution, known-answer or invariant checks, input verification, and scientific controls; a generic no-exception check is not numerical or scientific validation. Bind source and consumed inputs separately to the execution record. An unsigned JSON receipt is a record of checks, not independently authenticated proof that a run occurred. A checksum verifies integrity, not scientific validity. A formal proof certifies its stated proposition under its assumptions, not its correspondence to a physical system. Scientific interpretation, measurement validity, external correspondence and claim adjudication remain separate.
 
 ## 7. Human and AI roles
 
 AI may propose experiments, inspect public code, write scripts, find defects, explain evidence and assist with formal verification. The human researcher retains authority over hypotheses, measurement choices, falsifiers, confirmatory thresholds and adjudicated claims.
 
-Historically the workflow sometimes used several model roles (compiler/router, skeptic, verifier and explainer). These are optional aids, not independent scientific evidence merely because different models agree. Prefer mechanical checks and independent data or implementations when a claim requires independent verification. Disclose AI involvement accurately; an AI-free deterministic execution path does not imply an AI-free research design.
+Historically the workflow sometimes used several model roles (compiler/router, skeptic, verifier and explainer). These are optional aids, not independent scientific evidence merely because different models agree. Prefer mechanical checks and independent data or implementations when a claim requires independent verification. Disclose material AI involvement: tools or model versions when known, roles in design, code, analysis and interpretation, and how their contributions were checked. Do not infer independence from different assistant names. An AI-free deterministic execution path does not imply an AI-free research design. Full chat logs are not required; do not disclose private content to document AI use.
 
 Use computational restraint. Prefer a small, interpretable experiment to an expensive sweep whose results cannot be meaningfully inspected. Expand only when a documented question or failure justifies the expense.
 
@@ -112,9 +115,13 @@ Use computational restraint. Prefer a small, interpretable experiment to an expe
 
 Phone Science is a general research methodology, not a commitment to any particular scientific theory or program. A participant can reproduce a historical analysis, collect fresh observations, or investigate a new question. Clearly distinguish those activities. The [Galileo example](examples/first-experiment/README.md) offers a first exercise with historical data and an optional independent physical replication.
 
+Before collecting, accessing or sharing data, check applicable ethics, safety, consent, privacy and data-use requirements. Research involving people, animals, hazardous materials or sensitive environments may need qualified supervision and independent review or permission. Phone Science supplies no such authorization. Follow the reporting and review standards appropriate to the discipline. Invite independent review; distinguish reproducing an analysis on the original data from replication with new data and from generalizing beyond the studied setting.
+
 ## 9. Historical lineage and reference implementations
 
-See [Reference implementations and audit](guides/REFERENCES.md) for public repository files retrieved on December 10, 2026, and their Git blob identifiers. Notebook Compiler supplies the hosted CLI pattern; Planck Operator Prism demonstrates externally acquired multi-gigabyte inputs; ApparentOrigin demonstrates bounded acquisition and a scientific counter-result. The source audit does not certify all historical executions.
+See [Reference implementations and audit](guides/REFERENCES.md) for public repository files retrieved on December 10, 2026, and their Git blob identifiers. Notebook Compiler supplies the hosted CLI pattern; ja-orbit-03 demonstrates a pinned upstream data submodule; Planck Operator Prism demonstrates externally acquired multi-gigabyte inputs; ApparentOrigin demonstrates bounded acquisition, statistical controls and a scientific counter-result recorded after a pre-run plan. The audit checks selected artifacts, arithmetic and hosted-run chronology, not every historical execution or scientific inference.
+
+The method is consistent with selected practices in the [National Academies' reproducibility and replicability report](https://www.nationalacademies.org/read/25303/chapter/3), [TOP guidelines](https://www.cos.io/initiatives/top-guidelines), [FAIR principles](https://doi.org/10.1038/sdata.2016.18) and [ALLEA research integrity code](https://allea.org/portfolio-item/european-code-of-conduct-2023/). These are references for applying appropriate standards, not accreditation or a claim of full compliance.
 
 ## 9A. Inquiry, replay and retries
 

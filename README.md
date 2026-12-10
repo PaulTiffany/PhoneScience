@@ -19,7 +19,7 @@ You can read the guides without an account. You do not need to pay for AI to tak
 
 ## Your own research
 
-[Make your own project](docs/guides/WALKTHROUGH.md#a-make-your-own-copy-once), then [change its front page](docs/guides/WALKTHROUGH.md#make-the-project-yours) to describe your question. Keep this guide in the docs folder so you can always find the lessons. [Start your own test](docs/guides/RESEARCHER.md) when you are ready.
+[Make your own project](docs/guides/WALKTHROUGH.md#a-make-your-own-copy-once), then [change its front page](docs/guides/WALKTHROUGH.md#make-the-project-yours) to describe your question. Keep this guide in the docs folder so you can always find the lessons. New projects get a copy of the current guides; existing projects do not change on their own. [Start your own test](docs/guides/RESEARCHER.md) when you are ready. [Find data for your test](docs/guides/RESEARCHER.md#find-data-for-your-test) without copying a whole archive.
 
 - [Experiments](experiments/README.md) — your questions and test plans.
 - [Results](results/README.md) — what you found and how to check it.
@@ -40,6 +40,6 @@ A green check means the computer finished its checks. It does not mean your idea
 
 Phone Science is still being tested. We build it from a phone with help from remote tools.
 
-Methodology v0.2 is a draft. All six Galileo software checks passed on a separate computer. We have not yet verified a successful run on GitHub or completed a beginner trial. No research jobs run on their own.
+Methodology v0.3 is a draft. All six Galileo software checks passed on a separate computer. We have not yet verified a successful run on GitHub or completed a beginner trial. No research jobs run on their own.
 
 [MIT License](LICENSE) — Copyright (c) 2026 Paul Carver Tiffany III. Data and other work from outside this project keep their original rights and terms.

@@ -24,6 +24,26 @@ There are two ways to start:
 
 An AI can suggest a prediction. It is not an approved test until you approve those details. Do not turn an old exploratory result into a planned test after the fact.
 
+### Find data for your test
+
+You do not need to own the data to study it. Start with a trusted source, such as a research team's data page, a public archive or a government science agency.
+
+- **Your own data:** Save small files in your project if it is safe to share them.
+- **Data on GitHub:** Ask your AI or teammate to link to a fixed version using a Git submodule. This is a link to another project at a saved version. You do not need to copy its files into your project.
+- **Data in a science archive:** Ask the remote computer to fetch only the files it needs. You do not need to download them to your phone.
+
+Write down who made the data, the source link, the version, the units and the rules for using it. Many data sets have a DOI, a lasting link you can use to cite the source. Public access does not always mean you can copy or share the data.
+
+Ask your AI to check that the computer used the right files. It can compare a file's hash (a code made from its bytes) with the expected code. If the file changed or is missing, do not quietly use a new one. Record the problem. A new version may need a new test plan.
+
+For an example using real hosted data, see the [carbon data project](https://github.com/PaulTiffany/ja-orbit-03/blob/a4e4877d5f6447f5a32334a0f024ac8c8722f511/packets/0004-co2-fossil-submodule.md). You do not need to learn Git commands to begin.
+
+### Make a fair test
+
+Think about what else could explain the result. How many readings do you need? How well can you measure them? Could you compare with another test or check your idea on new data? Ask your AI or a person who knows the subject for help. Write down what you have already seen before making a new prediction. A saved plan is not proof that you had not seen the results.
+
+Check safety and data rights first. If your work involves people, animals, risky materials or private data, get the right help and any needed consent or approval before you start. Phone Science does not give you permission to do unsafe research.
+
 ## 2. Run your test
 
 Your plan tells the computer what you want to do. It may still need code to run. You can ask an AI or teammate to write the code and set up a workflow (the steps the remote computer follows). Keep the code and plan in your project.
@@ -56,6 +76,8 @@ Write down:
 - Which data you used and what checks passed or failed.
 - What you measured, with units, and where to find the evidence.
 - What you learned, what you still do not know, and whether your test supports or goes against your prediction.
+- What changed from your plan, and what may affect the result.
+- How AI helped, if you used it, and how you checked its work.
 
 If the test failed to run or the evidence is too weak to answer the question, say so. Keep results that go against your guess. Save useful evidence before temporary files expire. Keep small files others need to check your work, as long as you have the right to share them.
 

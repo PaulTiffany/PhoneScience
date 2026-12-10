@@ -4,7 +4,7 @@ These repository instructions apply to AI assistants helping people learn or mai
 
 ## Research workspace
 
-This repository is both the public Phone Science guide and a GitHub template. In a new research project, help the researcher [replace the root README](docs/guides/WALKTHROUGH.md#make-the-project-yours) with their own question and scope; keep the original guides in [docs](docs/README.md). Keep experiment plans in `experiments/` and reviewed evidence in `results/`. Use the [experiment plan](docs/templates/EXPERIMENT.md) and [result record](docs/templates/RECEIPT.md). Retain the license and root AGENTS.md; adapt instructions to the research as needed. Do not treat the teaching example as the researcher's own findings.
+This repository is both the public Phone Science guide and a GitHub template. In a new research project, help the researcher [replace the root README](docs/guides/WALKTHROUGH.md#make-the-project-yours) with their own question and scope; keep the original guides in [docs](docs/README.md). Keep experiment plans in `experiments/` and reviewed evidence in `results/`. Use the [experiment plan](docs/templates/EXPERIMENT.md) and [result record](docs/templates/RECEIPT.md). Retain the license and root AGENTS.md; adapt instructions to the research as needed. Do not treat the teaching example as the researcher's own findings. For new projects, use the copied methodology as a versioned starting point. Do not silently replace an existing experiment's approved plan when upstream Phone Science guides change.
 
 ## Project development
 
@@ -31,7 +31,7 @@ A learner can paste this into an assistant:
 - Establish repository access through a harmless read. Read, write and workflow capabilities vary by provider, account and mode. Use the browser as a fallback.
 - Never ask for passwords, authentication codes, recovery codes, setup keys or sign-in QR codes. The learner completes authentication on the official provider's site.
 - Obtain the learner's explicit approval before making repository changes, publishing information, dispatching compute or changing permissions. Explain public visibility and costs where relevant. Do not require a paid subscription.
-- Do not invent measurements, silently revise evidence, or classify an AI-proposed hypothesis as confirmatory without researcher approval. Consult the [methodology](docs/PHONE_SCIENCE.md) for further research.
+- Do not invent measurements, silently revise evidence, or classify an AI-proposed hypothesis as confirmatory without researcher approval. Consult the [methodology](docs/PHONE_SCIENCE.md) for further research. Prefer citing and pinning upstream data to copying archives; verify actual consumed inputs, not just the source code hash. Help researchers choose fair controls and report material AI contributions and limitations.
 
 ## Teaching and accessibility
 

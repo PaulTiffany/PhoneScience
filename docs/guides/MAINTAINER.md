@@ -9,7 +9,8 @@ Keep one CLI for local and hosted execution. Git holds the source, experiment co
 | Situation | Mechanism | Required evidence |
 |---|---|---|
 | Small redistributable fixtures | Git-tracked files | Identity, origin, license, digest |
-| Independent dataset repository | Git submodule | Commit pin, LFS/external object checks where needed |
+| Independent dataset repository | Git submodule | Expected and checked-out commit, consumed file paths and digests, LFS/external object checks where needed |
+| External file | URL + version + SHA-256 index | Expected and actual digest, source citation, access and license |
 | Large archive | Bounded remote download/cutout | Product ID/release, query, expected and actual digests where available |
 | Repeat costly downloads | Optional cache | Same identity/integrity checks on cache hit and miss |
 
@@ -20,7 +21,7 @@ If no expected digest exists, discovery can establish one; label the first acqui
 - Scope triggers to experiment code and contract paths; provide manual dispatch. Record the resolved commit.
 - Use least privilege (normally `contents: read`), pinned actions and locked dependencies where possible. Record effective software versions and runner environment. Never expose secrets to untrusted code or logs.
 - Bound time, downloaded bytes, storage and concurrency. Count actual transfers, including retries and incomplete downloads. Configure an explicit job/compute budget before expanding a sweep.
-- Validate target identity, schema, units, calibration and input hashes before analysis. Validate the result schema and controls after analysis. Treat scientific disagreement separately from execution failure.
+- Validate target identity, schema, units, calibration and input hashes before analysis. Check submodule revisions, file digests and cache contents; do not rely on a minimum file size or a hash of the analysis script. Bind actual consumed input identities and the code revision separately in the receipt. Validate the result schema and appropriate known-answer, invariant or scientific controls after analysis. Record what each check establishes; generic execution checks must not be called numerical validation. Treat scientific disagreement separately from execution failure.
 - Always attempt to emit a diagnostic/receipt when a stage fails. Use allowlisted output paths, exclude secrets and raw data by default, and make missing mandatory output an execution failure.
 - Put small durable evidence in the appropriate versioned research repository or archive, through review; artifacts and caches are temporary. Public receipts must not depend on private source access or leak private inputs. Include hashes of evidence files, not secrets or credentials.
 
