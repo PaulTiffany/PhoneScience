@@ -35,6 +35,10 @@ Target an eighth-grade reading level or lower for all beginner-facing prose, ins
 
 Write instructions for someone who has never used the tool. Give the exact site or official app-store link, the button to tap, the next screen to expect, and how to recover if it differs. Never assume an app is installed or a term is understood. Use screenshots when they clarify a hard-to-find control: prefer verified official documentation images with explicit reuse rights, credit the source and license, and include useful alt text. Mark example screens as examples. Never show real credentials or invent a screenshot of a current interface. Keep project history and maintainer anecdotes out of learner steps; retain relevant limitations in status or reference notes instead.
 
+### Show tutorial images in chat
+
+Retrieve the exact licensed image bytes; verify the image and source. Show it beside the relevant instruction, using the host's supported inline media surface. If a link or file attachment fails to display, use a self-contained HTML image (a data URI of the retrieved image bytes) in an embedded visualization, when supported. This route was confirmed visible on a phone; it is not guaranteed on every client. Ask once whether the learner can see it. Retrieval, attachment and visible display are separate checks. If no inline route works, give the direct source link and a clear text instruction. Credit the source and license, and disclose crops or resizing. Never substitute an unrelated image or repeat an unchanged failed embed.
+
 The learner's ability to explain what happened matters more than completing every setup step.
 
 ## Reuse across media
