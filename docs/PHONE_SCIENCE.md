@@ -3,6 +3,8 @@
 **Methodology v0.2 — draft for researcher approval, 2026-12-10**  
 **Research lineage:** Paul Tiffany, May–August 2026 and onward.
 
+**Implementation status:** The Galileo example has regression checks. Hosted execution, a fresh template-based project on a phone, and independent beginner trials remain open. Approval of the written method is separate from evidence of usability.
+
 ## 1. Purpose
 
 Phone Science is a method for conducting reproducible computational research from a lightweight, browser-accessible control surface. The phone is sufficient for directing, inspecting and adjudicating an experiment; the data and computation may reside elsewhere. A phone is not required: the same protocol should work from any ordinary browser or local command line.
@@ -134,3 +136,5 @@ An experiment qualifies as Phone Science when a researcher can, from an ordinary
 - Direct an independent replay without relying on conversational memory or a particular AI assistant.
 
 The objective is not to automate away scientific judgment. It is to make that judgment possible without owning or operating the entire computational infrastructure.
+
+For the PhoneScience template itself, final acceptance should exercise a new project created from the native template: replace its front page, follow the setup guide, run the historical example, retain and inspect its evidence, and complete a small original study. An independent beginner must be able to distinguish successful execution from a scientific conclusion. Record missing steps, failed attempts, and any assistance the guides did not provide. A successful pilot does not validate every future research project.

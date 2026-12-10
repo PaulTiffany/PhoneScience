@@ -24,6 +24,8 @@ You can read the guides without an account. You do not need to pay for AI to tak
 - [Experiments](../experiments/README.md) — your questions and test plans.
 - [Results](../results/README.md) — what you found and how to check it.
 
+[Share a project or get help](https://github.com/PaulTiffany/PhoneScience/discussions) if you want to meet other researchers. [Report a problem](https://github.com/PaulTiffany/PhoneScience/issues) with Phone Science itself.
+
 ## For research teams
 
 - [Methodology](PHONE_SCIENCE.md) — rules for sound, repeatable research.
@@ -36,8 +38,8 @@ A green check means the computer finished its checks. It does not mean your idea
 
 ## Status and license
 
-Phone Science grew out of Paul Carver Tiffany III's research, starting in May 2026. We aim to develop Phone Science itself from a phone.
+Phone Science is still being tested. We build it from a phone with help from remote tools.
 
-Methodology v0.2 is a draft for researcher approval. The Galileo lesson can be started by hand, but we have not yet verified a successful hosted run. No research jobs run on their own.
+Methodology v0.2 is a draft. The Galileo example has software checks, but we have not yet verified a successful run on GitHub or completed a beginner trial. No research jobs run on their own.
 
 [MIT License](../LICENSE) — Copyright (c) 2026 Paul Carver Tiffany III. Data and other work from outside this project keep their original rights and terms.

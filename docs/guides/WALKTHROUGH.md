@@ -120,14 +120,14 @@ You can paste the summary or a screenshot if the AI cannot find it. Hide any pri
 
 ## 3. Contribute an idea
 
-You can ask a science question without writing code. Think of a question where a test could change your mind.
+You can study your own question. You do not need permission from PhoneScience.
 
-1. Open the original [PhoneScience project](https://github.com/PaulTiffany/PhoneScience) and sign in.
-2. Tap **Issues**, then **New issue**, if you see those buttons. This is like leaving a note for the project team.
-3. Give your idea a short title. Say what you want to find out and what might change your mind.
-4. Check that you have not shared anything private. Send the note only if you want it to be public.
+- To ask a question, get help or share a project, open [Phone Science Discussions](https://github.com/PaulTiffany/PhoneScience/discussions). Sign in and tap **New discussion**. Pick a topic that fits your post. Tell people what you are studying or where you got stuck. If you share your project, include its link.
+- To report a problem with Phone Science itself, open [Issues](https://github.com/PaulTiffany/PhoneScience/issues) and tap **New issue**. Tell us what you tried and what happened. For example, report a broken link or a test that will not run.
 
-If you prefer, keep the question in your own notes. A teammate or an AI can help you write a [plan for a test](../templates/EXPERIMENT.md). You should understand the plan before you approve it.
+Check that your post does not contain anything private. Share only if you want your message to be public. A shared project is not proof that its results are right.
+
+You can also keep your question in your own project or notes. Use the [test plan](../templates/EXPERIMENT.md) to get started.
 
 ## If you get stuck
 

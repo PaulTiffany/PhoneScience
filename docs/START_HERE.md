@@ -15,7 +15,7 @@ Start with a question. Let a remote computer help with the math. Look at the res
 | Change my project's front page | [Make the project yours](guides/WALKTHROUGH.md#make-the-project-yours) |
 | Plan my own science test | [Researcher guide](guides/RESEARCHER.md) |
 | Run my first test | [Run the experiment](guides/WALKTHROUGH.md#2-run-the-practice-experiment) |
-| Share a science question | [Share an idea](guides/WALKTHROUGH.md#3-contribute-an-idea) |
+| Share a question or my project | [Share an idea](guides/WALKTHROUGH.md#3-contribute-an-idea) |
 | Set up tools for a research team | [Maintainer guide](guides/MAINTAINER.md) |
 
 ## Five useful words
