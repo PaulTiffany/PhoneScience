@@ -66,14 +66,14 @@ Input: {origin}. Time: {time_unit}. Distance: {distance_unit}.
 | ---: | ---: | ---: | ---: |
 {table}
 
-Typical error (root mean square, in {distance_unit}):
+How far off were the two guesses? (Error in {distance_unit}; smaller is better.)
 
 - Steady-speed model: {linear_err:.3f}
 - Time-squared model: {square_err:.3f}
 
-**Smaller error: {winner}.** A smaller error means the model's predictions are closer to these recorded numbers. Both models were fitted to the same data; this is not an independent prediction test. A contrary result is not a software failure.
+**Smaller error: {winner}.** This idea fits the recorded numbers better. The computer used these same numbers to fit both ideas. It did not test them on new data. The test can finish even if the results go against your guess.
 
-Historical mode reanalyzes transcribed observations, not a newly performed physical experiment. Participant mode uses your supplied distances without independently verifying how they were measured. Do not infer an absolute gravitational acceleration from the historical units.
+If you used Galileo's numbers, you studied old data. You did not do a new physical test. If you entered your own numbers, the computer cannot check how you measured them. We cannot use Galileo's old units here to find the strength of gravity.\n\nMethod note: error is root-mean-square error on the fitted data, not a test on new observations.
 
 Code revision: {result["commit"]}
 """
