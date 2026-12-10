@@ -106,15 +106,9 @@ Historically the workflow sometimes used several model roles (compiler/router, s
 
 Use computational restraint. Prefer a small, interpretable experiment to an expensive sweep whose results cannot be meaningfully inspected. Expand only when a documented question or failure justifies the expense.
 
-## 8. Astronomical instance
+## 8. Domain independence
 
-For a Roman (Nancy Grace Roman Space Telescope) commensuration pilot, the public research repository can hold a standalone experiment contract and manifest while the official archive hosts the observations. A first exploratory run should characterize one bounded region and available data products, then assess controlled restrictions of access.
-
-For example: use calibrated observations with known product identity; define a reference representation and controlled transformations; record changes in source distinguishability, inference and uncertainty. Introduce independent observations only after specifying registration, point-spread function, bandpass, selection and calibration effects. Treat the reference as a reference, not as physical ground truth. Report mismatches and null results. Do not infer exotic cosmological structure merely from a failed source match or a lossy transformation.
-
-The first run can be an acquisition and measurement preflight. This is not an approved scientific hypothesis or a claim that Roman data have already been acquired. Subsequent empirical hypotheses, falsifiers and thresholds require researcher approval under Section 3.
-
-The public implementation must stand on its own, without depending on private research repositories or disclosing private collaboration material.
+Phone Science is a general research methodology, not a commitment to any particular scientific theory or program. A participant can reproduce a historical analysis, collect fresh observations, or investigate a new question. Clearly distinguish those activities. The [Galileo example](examples/first-experiment/README.md) offers a first exercise with historical data and an optional independent physical replication.
 
 ## 9. Historical lineage and reference implementations
 
