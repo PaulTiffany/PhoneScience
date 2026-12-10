@@ -27,4 +27,4 @@ The researcher may stop, defer, or decide that a finding is not consequential. F
 
 ## First practice run
 
-Use a known existing public workflow, for example [ApparentOrigin Phase 1A](https://github.com/PaulTiffany/ApparentOrigin/actions/workflows/phase1-mass.yml). Read its [preregistration](https://github.com/PaulTiffany/ApparentOrigin/blob/main/docs/phase1-preregistration.md) before dispatch. This consumes runner resources and requires permission; do not run it merely to demonstrate the UI. A prior run or committed result can be used for the reading exercise instead.
+Use the [Galileo rolling-ball walkthrough](WALKTHROUGH.md). Read the historical observations, run the analysis in your own fork, and optionally collect new measurements. Do not confuse historical reanalysis with physical replication. A contrary outcome is not a software failure.
