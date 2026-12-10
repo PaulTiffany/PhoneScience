@@ -1,78 +1,89 @@
-# Your first Phone Science walkthrough
+# Your first Phone Science lesson
 
-*No programming or prior GitHub knowledge required.* Start in your phone browser. You can do any one of these exercises; the first needs no account.
+You can follow these steps with a phone. No coding skills are needed. You can do any of the three parts on its own.
 
 ## 1. Read a real result (no account required)
 
 1. Open [Galileo's rolling-ball experiment](../examples/first-experiment/README.md).
-2. Read the historical numbers. At the first time interval the ball traveled 33 points; after two intervals it traveled 130. Is that closer to twice or four times the first distance?
-3. Imagine a ball rolling down a gentle slope. Does it travel at the same speed throughout, or accelerate?
-4. Read the sources and the note about the corrected final measurement. These are historical observations as transcribed by later authors, not measurements collected by this project.
+2. Look at the numbers. After one tick of time, the ball went 33 points. After two ticks, it went 130 points.
+3. Is 130 closer to twice 33 or four times 33? What does that tell you about the ball's speed?
+4. Read the note about where the numbers came from. We did not measure them ourselves.
 
-If using an assistant, ask: “Explain Galileo's experiment in everyday language. Use the recorded numbers, identify the two explanations being tested, and distinguish what the data show from what is assumed.”
+Ask your AI, if you use one: “Explain Galileo's experiment in simple words. Help me understand the numbers.”
 
-You have just practiced reading historical scientific evidence. No account is needed.
+You just looked at a piece of real science. You did not need an account.
 
 ## 2. Run the practice experiment
 
 ### A. Make your own copy (once)
 
-1. Complete the [account and security setup](SETUP.md). You do not need to connect an AI assistant.
-2. Open [PhoneScience](https://github.com/PaulTiffany/PhoneScience) while signed into GitHub.
-3. Find **Fork** near the top. A fork is your own copy of the project. If the button is hidden, use your phone browser's desktop site setting. Choose your own account as the owner, keep the name PhoneScience, and create the fork. If you already have a repository with that name, choose a different name and use it throughout the guide.
-4. Confirm that the page now says YOUR-USERNAME/PhoneScience, not PaulTiffany/PhoneScience. You can make changes in your copy without changing the original.
+1. Follow [steps 1 and 2 of the setup guide](SETUP.md) to get a GitHub account.
+2. Open [PhoneScience](https://github.com/PaulTiffany/PhoneScience).
+3. Look for **Fork** near the top. Tap it to make a copy of the project. If you cannot see it, try your browser's Desktop site option.
+4. Choose your account as the owner. Keep the name PhoneScience, or pick a different name if that name is taken. Tap **Create fork**.
+5. Check that the page shows YOUR-USERNAME/PhoneScience (or the name you picked). This is your own copy.
 
-This is a public practice project. Do not add personal or confidential data to it. The experiment uses a small transcription of Galileo's historical observations and does not need any API key or paid data.
+You can change your copy without changing the original. It is public, so do not put private information in it.
 
-### B. Tell the remote computer to run
+### B. Start the test
 
-1. In your copy, open the **Actions** tab near the top. This is where GitHub lists tasks executed by its remote computers.
-2. GitHub may initially disable workflows in forks. If it displays a prompt to enable workflows, read it and enable them only if you are using this reviewed practice copy.
-3. Select **First Phone Science experiment** in the list of workflows.
-4. Open **Run workflow**, select the default branch (usually main), leave the optional distances field blank to use Galileo's numbers, then confirm the run. If the button is absent, check that you are in your own fork, workflows are enabled, and the workflow exists on the default branch. See [GitHub's manual run instructions](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow).
-5. A new run appears in the list. Open it. GitHub will show whether it is queued, in progress or finished. You may close the browser and return later. No need to keep your AI chat open.
+1. In your copy, tap the **Actions** tab. This is where GitHub runs tests on its computers.
+2. If GitHub asks you to enable workflows, read the message. Enable them only for this practice copy if you are happy to do so.
+3. Choose **First Phone Science experiment**.
+4. Tap **Run workflow**. Keep the default branch, usually called main. Leave the distances box empty to use Galileo's numbers. Tap the button to start.
+5. A new run should show up. Tap it to see its progress. You can close your browser and come back later.
 
-This workflow runs only when requested, has a five-minute timeout, and requires no special hardware. Standard GitHub-hosted runners for public repositories are ordinarily free; verify your account's billing settings if using a private repository or nonstandard runner. Do not enable paid compute for this lesson.
+The test has a five-minute time limit. It does not need any paid data. Standard GitHub computers are usually free to use for public projects. Check your account's billing settings before using a private project or a paid computer. Do not turn on paid compute for this lesson.
 
-### C. Read the result
+Can't find the button? Check that you are in your own copy and that Actions is enabled. See [GitHub's run guide](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow).
 
-1. Open the completed run and look for its summary. The table compares the recorded distances with two fitted explanations: steady speed and increasing speed. Look at the typical errors; smaller means closer to these observations.
-2. If available, open or download **first-experiment-evidence** in the Artifacts section. The artifact is a small ZIP containing a readable summary, a structured results file and a SHA-256 checksum list. On your phone, open the ZIP in your Files app if needed; the run summary is sufficient for the introductory reading exercise.
-3. Record the run's page link and answer: “Which explanation fits the recorded distances better, and how do you know?”
-4. If the run fails, inspect the failed step or ask an assistant to explain the diagnostic. Do not claim the expected table was measured if it was never produced.
+### C. Read the results
 
-The historical analysis is not a newly performed physical experiment. For an independent household replication, follow the [ball-and-ramp instructions](../examples/first-experiment/README.md#3-optional-perform-the-experiment-yourself). The same workflow accepts your own measured distances at equal time intervals. Leave the field blank if you have not collected measurements. Its purpose is to learn how to separate the question, procedure, evidence and judgment. The [experiment description](../examples/first-experiment/README.md) explains the expected result. The first hosted execution has not yet been independently verified by the project maintainer at the time this guide was written.
+1. Open your finished run. Find its summary.
+2. Look at the table. It shows the recorded distances and two guesses for how the ball moves: steady speed and constant acceleration (speed that grows at a steady rate).
+3. Find the error for each guess. A smaller error means the guess is closer to the recorded numbers.
+4. Which guess fits better? How do you know? Save the link to your run and write down your answer.
 
-Artifacts are temporary (14 days for this example); retain important evidence separately if you want to refer to it later. See [GitHub artifact instructions](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/download-workflow-artifacts).
+If the run fails, read the message for the step that failed. An AI can help explain it. Do not claim you got a result if the test did not finish.
 
-### D. Optional: ask your AI to help
+You can also download **first-experiment-evidence** under Artifacts. An artifact is a file made by the test. This one is a small ZIP file. Open it in your phone's Files app to see the summary and data. It also holds codes called checksums, which help check that the files did not change. GitHub keeps this file for 14 days. Save a copy if you need it later.
 
-After connecting your practice repository in the [setup guide](SETUP.md), try:
+More help: [Download a result file](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/download-workflow-artifacts).
 
-> Open my repository YOUR-USERNAME/PhoneScience. Explain examples/first-experiment/README.md in everyday language. Read my run summary if you have access; otherwise tell me what you cannot retrieve. Do not modify anything. Which explanation better fits the observations, and what does that establish?
+### D. Try your own measurements (optional)
 
-If the assistant cannot access the run, paste the non-sensitive summary text or show a screenshot with credentials hidden. Never paste sign-in codes or recovery secrets.
+[Roll a ball down a ramp at home](../examples/first-experiment/README.md#3-optional-perform-the-experiment-yourself). Enter your own measured distances in the workflow, along with the time between each reading. Run it again. Leave the distances box empty only if you want to use Galileo's data.
+
+Studying old numbers is not the same as doing the physical test yourself. Both can teach you something. We have not yet checked a successful hosted run of this lesson.
+
+### E. Learn with your AI (optional)
+
+Follow the [setup guide](SETUP.md) to link your project. Then try:
+
+> Open my PhoneScience project. Help me read the results of my run. Tell me what you can see and what you cannot see. Ask me what I think the results mean.
+
+You can paste the summary or a screenshot if the AI cannot find it. Hide any private information. Never share sign-in or recovery codes.
 
 ## 3. Contribute an idea
 
-You do not need to write code. Think of a question where different observations might change your mind.
+You can ask a science question without writing code. Think of a question where a test could change your mind.
 
-1. In the original [PhoneScience repository](https://github.com/PaulTiffany/PhoneScience), open **Issues** and choose **New issue** if available. (You need a GitHub account; the project may limit issue creation.)
-2. Give your question a short title. Write what interests you, what observations you would need, and what result might change your opinion. You may leave details unresolved.
-3. Review for personal or confidential information, then submit it if you want the question public. If not, keep the question in a private note and discuss it with your collaborator.
-4. A maintainer or AI assistant can help transform your idea into an [experiment contract](../templates/EXPERIMENT.md). Review any proposed measures, controls and thresholds before approving a confirmatory experiment. No need to approve a proposal you do not understand.
+1. Open the original [PhoneScience project](https://github.com/PaulTiffany/PhoneScience) and sign in.
+2. Tap **Issues**, then **New issue**, if you see those buttons. This is like leaving a note for the project team.
+3. Give your idea a short title. Say what you want to find out and what might change your mind.
+4. Check that you have not shared anything private. Send the note only if you want it to be public.
 
-The goal is meaningful participation, not learning to type commands. If you want to continue, the [researcher guide](RESEARCHER.md) explains how to move from a question to a reproducible research finding.
+If you prefer, keep the question in your own notes. A teammate or an AI can help you write a [plan for a test](../templates/EXPERIMENT.md). You should understand the plan before you approve it.
 
 ## If you get stuck
 
-| Symptom | Next step |
+| Problem | What to try |
 | --- | --- |
-| Can't find Fork or Actions | Use your phone browser's desktop site option. |
-| Can't find Run workflow | Check your own fork, enable Actions if needed, and select the workflow name. |
-| GitHub asks for verification | Complete the official sign-in prompt yourself. See [setup](SETUP.md). |
-| A run has a red X | Read the failed stage; this is not automatically a scientific counter-result. |
-| Artifact is missing | Check run status, sign in, and check whether retention expired. |
-| Assistant can't see files | Check the authorized repository and use the browser as a fallback. |
+| Can't find Fork or Actions. | Try Desktop site in your browser. |
+| Can't find Run workflow. | Check your own copy and enable Actions if needed. |
+| GitHub asks for a code. | See the [setup guide](SETUP.md). |
+| The run has a red X. | Read the failed step. It does not mean your science idea was wrong. |
+| Can't download the result. | Sign in and check whether the file is still available. |
+| AI can't see a file. | Open it in your browser or check its access. |
 
-You are free to stop at any stage. Reading, questioning and reviewing evidence are already worthwhile contributions.
+You can stop at any point. Asking a good question and reading the evidence are part of science, too.
